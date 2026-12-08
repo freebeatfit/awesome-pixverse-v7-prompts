@@ -1,0 +1,34 @@
+name: Add a PixVerse prompt
+description: Share a verified PixVerse prompt (V7, V6 Max, V6, C1, or V5.x) with its original source post.
+title: 'Add prompt: '
+body:
+  - type: input
+    id: original-post
+    attributes:
+      label: Creator’s original post URL
+      description: Link to the X post, showcase page, Reddit post, or creator page where the prompt and clip were published.
+      placeholder: https://x.com/creator/status/123456789
+    validations:
+      required: true
+  - type: input
+    id: model-version
+    attributes:
+      label: PixVerse model version
+      description: Which PixVerse version generated the clip (for example PixVerse V7, PixVerse V6 Max, PixVerse V6, PixVerse C1, PixVerse V5.6, or PixVerse V5.5).
+      placeholder: PixVerse V6 Max
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the prompt exactly as the creator shared it. Do not include links or promotional text for other products.
+    validations:
+      required: true
+  - type: input
+    id: clip-title
+    attributes:
+      label: Short English title
+      description: Describe what the viewer sees.
+    validations:
+      required: true

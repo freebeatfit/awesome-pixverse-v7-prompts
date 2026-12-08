@@ -1,0 +1,6 @@
+Animate the portrait with subtle natural human micro-movements.
+Motion: gentle breathing in shoulders, one slow blink, tiny eye micro-movements, slight hair flutter from a soft breeze.
+Camera: very slow push-in, stabilized, preserve shallow depth of field.
+Lighting: keep the same soft key light, minimal exposure change.
+Preserve facial identity and composition from the input image, no warping.
+Style: cinematic realism, smooth motion, no jitter.

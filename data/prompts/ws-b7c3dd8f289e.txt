@@ -1,0 +1,6 @@
+Use the uploaded sci-fi corridor image as the starting frame.
+Keep the corridor, lighting and astronaut exactly the same.
+Slowly dolly the camera forward down the hallway toward the astronaut, with very subtle handheld movement.
+As the camera moves, add drifting dust and light fog in the air, and let a few ceiling lights flicker nervously in the distance.
+Style: realistic cinematic sci-fi, soft depth of field, slight film grain.
+Sound: low rumbling engine ambience, quiet metallic echoes, and a rising deep synth drone, no dialogue.
