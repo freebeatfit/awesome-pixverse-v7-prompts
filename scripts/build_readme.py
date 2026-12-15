@@ -13,6 +13,14 @@ except ImportError:
 
 TOOL = "https://freebeat.ai/pixverse-v7-ai-video-generator"
 REPO = "https://github.com/freebeatfit/awesome-pixverse-v7-prompts"
+STAND_IN_MODES = {"t2v", "i2v"}
+MODE_NAMES = {
+    "t2v": "Text → video",
+    "i2v": "Image → video",
+    "reference": "Reference media",
+    "transition": "First/last frame",
+    "extend": "Extend a clip",
+}
 README_LIMIT = 512_000
 PUBLIC_SOURCES = {
     "PixVerse Blog": "https://pixverse.ai/en/blog",
@@ -52,19 +60,14 @@ class Labels:
 LABELS = {
     "en": Labels(
         "English",
-        "{prompts} verified PixVerse prompts across {creators} sources, updated daily",
+        "{prompts} creator-credited PixVerse prompts across {creators} sources, updated daily",
         "Make one now",
-        "PixVerse V7 is announced as coming (not yet released) and is reported to bring "
-        "**up to 60-second single-pass video with native audio**. Every prompt here runs today "
-        "on Freebeat with **PixVerse V6 Max** — and automatically switches to **PixVerse V7** the day it launches.",
-        "README vs. one click on Freebeat",
-        ("Copy from README", "One click on Freebeat"),
+        "Start with the [PixVerse V7 Fusion recipes](V7-FUSION.md) for music videos, dance and lyric clips. The gallery below credits the model used for each preview. On Freebeat, the V7 page currently uses **PixVerse V6 Max** for text-to-video and image-to-video.",
+        "Using these prompts on Freebeat",
+        ("Copy from the gallery", "Create on Freebeat"),
         (
-            ("Prompt", "Copy, paste, adjust", "Already filled in, press create"),
-            ("Model", "Switch V5 / C1 / V6 tools manually", "Runs on **PixVerse V6 Max** today, **V7** on launch day"),
-            ("References", "Find a tool that takes them", "Text, image, video and audio"),
-            ("Frame", "Set it yourself", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 in one tap"),
-            ("Start", "New account at every tool", "Up to **1,300 free credits**"),
+            ("Prompt", "Open the prompt and copy its text", "Paste it into the video generator"),
+            ("Inputs", "Read the version and example", "Subscribers can use text or a starting image with V6 Max"),
         ),
         "Contents",
         (
@@ -92,19 +95,14 @@ LABELS = {
     ),
     "pt": Labels(
         "Português",
-        "{prompts} prompts verificados do PixVerse de {creators} fontes, atualizados diariamente",
+        "{prompts} prompts de PixVerse com créditos aos criadores de {creators} fontes, atualizados diariamente",
         "Crie um vídeo agora",
-        "O PixVerse V7 foi anunciado como próximo lançamento (ainda não disponível) e promete "
-        "**vídeos em passagem única de até 60 segundos com áudio nativo**. Todos os prompts aqui rodam hoje "
-        "no Freebeat com **PixVerse V6 Max** — e no **PixVerse V7** no dia em que for lançado.",
-        "README vs. um clique no Freebeat",
-        ("Copiar do README", "Um clique no Freebeat"),
+        "Comece com as [receitas PixVerse V7 Fusion](V7-FUSION.md) para clipes musicais, dança e letras. A galeria indica qual modelo gerou cada prévia. No Freebeat, a página V7 usa **PixVerse V6 Max** para gerar vídeos a partir de texto ou imagem.",
+        "Como usar os prompts no Freebeat",
+        ("Copiar da galeria", "Criar no Freebeat"),
         (
-            ("Prompt", "Copie, cole e ajuste", "Já preenchido, é só clicar em criar"),
-            ("Modelo", "Alterne entre V5 / C1 / V6 manualmente", "Roda no **PixVerse V6 Max** hoje e no **V7** no lançamento"),
-            ("Referências", "Procure uma ferramenta compatível", "Texto, imagem, vídeo e áudio"),
-            ("Formato", "Configure manualmente", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 em um toque"),
-            ("Início", "Uma conta nova em cada ferramenta", "Até **1.300 créditos grátis**"),
+            ("Prompt", "Abra e copie o texto", "Cole no gerador de vídeo"),
+            ("Entradas", "Confira o modelo e o exemplo", "Assinantes podem usar texto ou uma imagem com V6 Max"),
         ),
         "Índice",
         (
@@ -132,19 +130,14 @@ LABELS = {
     ),
     "es": Labels(
         "Español",
-        "{prompts} prompts verificados de PixVerse de {creators} fuentes, actualizados a diario",
+        "{prompts} prompts de PixVerse con créditos a sus creadores de {creators} fuentes, actualizados a diario",
         "Crea un vídeo ahora",
-        "PixVerse V7 está anunciado pero aún no se ha lanzado; se espera que ofrezca "
-        "**vídeos de hasta 60 segundos en una sola pasada con audio nativo**. Cada prompt aquí funciona hoy "
-        "en Freebeat con **PixVerse V6 Max** — y en **PixVerse V7** el día de su lanzamiento.",
-        "README vs. un clic en Freebeat",
-        ("Copiar del README", "Un clic en Freebeat"),
+        "Empieza con las [recetas de PixVerse V7 Fusion](V7-FUSION.md) para videoclips, baile y vídeos con letras. La galería indica qué modelo generó cada vista previa. En Freebeat, la página de V7 usa **PixVerse V6 Max** para generar vídeos a partir de texto o imagen.",
+        "Cómo usar los prompts en Freebeat",
+        ("Copiar de la galería", "Crear en Freebeat"),
         (
-            ("Prompt", "Copia, pega y ajusta", "Ya rellenado, pulsa crear"),
-            ("Modelo", "Cambia entre V5 / C1 / V6 manualmente", "Funciona hoy con **PixVerse V6 Max** y con **V7** al lanzarse"),
-            ("Referencias", "Busca una herramienta compatible", "Texto, imagen, vídeo y audio"),
-            ("Formato", "Ajústalo tú mismo", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 en un toque"),
-            ("Inicio", "Cuenta nueva en cada herramienta", "Hasta **1.300 créditos gratis**"),
+            ("Prompt", "Abre y copia el texto", "Pégalo en el generador de vídeo"),
+            ("Entradas", "Consulta el modelo y el ejemplo", "Los suscriptores pueden usar texto o una imagen con V6 Max"),
         ),
         "Índice",
         (
@@ -172,18 +165,14 @@ LABELS = {
     ),
     "ja": Labels(
         "日本語",
-        "{creators} の公開ソースから検証済み PixVerse プロンプト {prompts} 件を毎日更新",
+        "{creators} の公開ソースから出典付き PixVerse プロンプト {prompts} 件を毎日更新",
         "今すぐ動画を作る",
-        "PixVerse V7 は近日公開予定（未リリース）と発表されており、**ネイティブ音声付きで最長 60 秒の一括生成**に対応すると報じられています。"
-        "掲載されているすべてのプロンプトは、今日から Freebeat で **PixVerse V6 Max** を使ってすぐ実行でき、**PixVerse V7** 公開当日から V7 で動きます。",
-        "README からコピー vs. Freebeat でワンクリック",
-        ("README からコピー", "Freebeat でワンクリック"),
+        "ミュージックビデオやダンス、リリック動画には [PixVerse V7 Fusion の作例プロンプト](V7-FUSION.md) をご覧ください。各プレビューには生成モデルを記載しています。Freebeat の V7 ページでは、現在 **PixVerse V6 Max** でテキストや画像から動画を作成できます。",
+        "Freebeat での使い方",
+        ("ギャラリーからコピー", "Freebeat で作成"),
         (
-            ("プロンプト", "コピーして貼り付け、微調整", "入力済み、作成を押すだけ"),
-            ("モデル", "V5 / C1 / V6 を手動で切り替え", "今日は **PixVerse V6 Max**、公開当日から **V7** に対応"),
-            ("参照素材", "対応ツールを自分で探す", "テキスト・画像・動画・音声"),
-            ("画面比率", "手動で設定", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 をワンタップ"),
-            ("始め方", "ツールごとに新規登録", "最大 **1,300 無料クレジット**"),
+            ("プロンプト", "開いてテキストをコピー", "動画ジェネレーターに貼り付け"),
+            ("入力", "モデルと作例を確認", "加入者は V6 Max にテキストか開始画像を入力できます"),
         ),
         "目次",
         (
@@ -211,18 +200,14 @@ LABELS = {
     ),
     "ko": Labels(
         "한국어",
-        "{creators}개 출처에서 검증된 PixVerse 프롬프트 {prompts}개, 매일 업데이트",
+        "{creators}개 출처에서 출처를 표시한 PixVerse 프롬프트 {prompts}개, 매일 업데이트",
         "지금 영상 만들기",
-        "PixVerse V7은 출시 예고 단계(미출시)로, **네이티브 오디오와 함께 최대 60초 단일 패스 생성**을 지원할 것으로 알려져 있습니다. "
-        "여기의 모든 프롬프트는 지금 Freebeat에서 **PixVerse V6 Max**로 바로 실행되며, **PixVerse V7** 출시 당일부터 V7로 실행됩니다.",
-        "README 복사 vs. Freebeat 원클릭",
-        ("README에서 복사", "Freebeat 원클릭"),
+        "뮤직비디오, 댄스, 가사 영상은 [PixVerse V7 Fusion 프롬프트 예시](V7-FUSION.md)부터 살펴보세요. 각 미리보기에는 사용한 모델을 표시했습니다. 현재 Freebeat의 V7 페이지는 **PixVerse V6 Max**로 텍스트나 이미지에서 영상을 만듭니다.",
+        "Freebeat에서 프롬프트 사용하기",
+        ("갤러리에서 복사", "Freebeat에서 만들기"),
         (
-            ("프롬프트", "복사, 붙여넣기, 직접 수정", "이미 입력됨, 생성만 클릭"),
-            ("모델", "V5 / C1 / V6 도구를 직접 전환", "오늘은 **PixVerse V6 Max**, 출시 당일부터 **V7** 실행"),
-            ("참조 자료", "지원 도구를 직접 찾기", "텍스트, 이미지, 영상, 오디오"),
-            ("화면 비율", "직접 설정", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 한 번의 탭으로"),
-            ("시작", "도구마다 새 계정 가입", "최대 **1,300 무료 크레딧**"),
+            ("프롬프트", "열어서 텍스트 복사", "영상 생성기에 붙여넣기"),
+            ("입력", "모델과 예시 확인", "구독자는 V6 Max에 텍스트나 시작 이미지를 입력할 수 있습니다"),
         ),
         "목차",
         (
@@ -250,19 +235,14 @@ LABELS = {
     ),
     "de": Labels(
         "Deutsch",
-        "{prompts} verifizierte PixVerse-Prompts aus {creators} Quellen, täglich aktualisiert",
+        "{prompts} PixVerse-Prompts mit Urheberangabe aus {creators} Quellen, täglich aktualisiert",
         "Jetzt ein Video erstellen",
-        "PixVerse V7 ist angekündigt (noch nicht veröffentlicht) und soll **bis zu 60 Sekunden Video "
-        "in einem Durchgang mit nativem Ton** bringen. Jeder Prompt hier läuft heute auf Freebeat mit "
-        "**PixVerse V6 Max** — und ab dem Starttag direkt auf **PixVerse V7**.",
-        "README vs. ein Klick in Freebeat",
-        ("Aus README kopieren", "Ein Klick in Freebeat"),
+        "Die [PixVerse-V7-Fusion-Vorlagen](V7-FUSION.md) helfen bei Musikvideos, Tanzclips und Lyric-Videos. Zu jeder Vorschau steht das verwendete Modell. Die V7-Seite bei Freebeat nutzt derzeit **PixVerse V6 Max** für Videos aus Text oder Bild.",
+        "Prompts bei Freebeat verwenden",
+        ("Aus der Galerie kopieren", "Bei Freebeat erstellen"),
         (
-            ("Prompt", "Kopieren, einfügen, anpassen", "Schon ausgefüllt, auf Erstellen klicken"),
-            ("Modell", "Zwischen V5 / C1 / V6 selbst wechseln", "Läuft heute mit **PixVerse V6 Max**, ab Launch mit **V7**"),
-            ("Referenzen", "Passendes Tool selbst suchen", "Text, Bild, Video und Audio"),
-            ("Format", "Selbst einstellen", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 mit einem Klick"),
-            ("Start", "Neues Konto bei jedem Tool", "Bis zu **1.300 Gratis-Credits**"),
+            ("Prompt", "Text öffnen und kopieren", "In den Videogenerator einfügen"),
+            ("Eingaben", "Modell und Beispiel ansehen", "Abonnenten können Text oder ein Startbild mit V6 Max verwenden"),
         ),
         "Inhalt",
         (
@@ -290,19 +270,14 @@ LABELS = {
     ),
     "fr": Labels(
         "Français",
-        "{prompts} prompts PixVerse vérifiés issus de {creators} sources, mis à jour chaque jour",
+        "{prompts} prompts PixVerse crédités à leurs créateurs issus de {creators} sources, mis à jour chaque jour",
         "Créez une vidéo maintenant",
-        "PixVerse V7 est annoncé mais pas encore sorti : il devrait apporter **jusqu’à 60 secondes de vidéo "
-        "en une seule passe avec audio natif**. Chaque prompt ici tourne dès aujourd’hui sur Freebeat avec "
-        "**PixVerse V6 Max** — et sur **PixVerse V7** dès le jour de sa sortie.",
-        "README vs. un clic dans Freebeat",
-        ("Copier depuis le README", "Un clic dans Freebeat"),
+        "Commencez par les [recettes PixVerse V7 Fusion](V7-FUSION.md) pour clips musicaux, danse et vidéos de paroles. La galerie indique le modèle utilisé pour chaque aperçu. Sur Freebeat, la page V7 utilise actuellement **PixVerse V6 Max** pour créer des vidéos à partir d’un texte ou d’une image.",
+        "Utiliser ces prompts sur Freebeat",
+        ("Copier depuis la galerie", "Créer sur Freebeat"),
         (
-            ("Prompt", "Copiez, collez, ajustez", "Déjà rempli, cliquez sur créer"),
-            ("Modèle", "Jonglez entre V5 / C1 / V6", "Tourne sur **PixVerse V6 Max** aujourd’hui, **V7** dès la sortie"),
-            ("Références", "Trouvez un outil compatible", "Texte, image, vidéo et audio"),
-            ("Format", "Réglez-le vous-même", "21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 en un clic"),
-            ("Départ", "Un nouveau compte sur chaque outil", "Jusqu’à **1 300 crédits gratuits**"),
+            ("Prompt", "Ouvrir et copier le texte", "Coller dans le générateur vidéo"),
+            ("Entrées", "Consulter le modèle et l’exemple", "Les abonnés peuvent utiliser du texte ou une image avec V6 Max"),
         ),
         "Sommaire",
         (
@@ -330,18 +305,14 @@ LABELS = {
     ),
     "zh-CN": Labels(
         "简体中文",
-        "收录来自 {creators} 个公开来源的 {prompts} 条实测验证 PixVerse 提示词，每日更新",
+        "收录来自 {creators} 个公开来源的 {prompts} 条 PixVerse 提示词，每日更新",
         "现在就做一支视频",
-        "PixVerse V7 已预告即将发布（尚未正式上线），据称将支持**单次直出最长 60 秒视频与原生音频**。"
-        "本仓库里的每一条提示词，今天即可在 Freebeat 上用 **PixVerse V6 Max** 一键生成，**PixVerse V7** 发布当天即无缝切换至 V7 运行。",
-        "复制 README 提示词，还是一键打开 Freebeat",
-        ("从 README 复制", "在 Freebeat 一键打开"),
+        "做 MV、舞蹈或歌词视频，先看 [PixVerse V7 Fusion 提示词模板](V7-FUSION.md)。下方图库逐条标注预览所用的模型。目前 Freebeat 的 V7 页面由 **PixVerse V6 Max** 提供文生视频和图生视频。",
+        "怎么在 Freebeat 使用这些提示词",
+        ("从图库复制", "在 Freebeat 生成"),
         (
-            ("提示词", "复制、粘贴、手动调整", "已自动填入，直接点生成"),
-            ("模型版本", "自己找 V5 / C1 / V6 入口", "今天跑 **PixVerse V6 Max**，上线当天直连 **V7**"),
-            ("参考素材", "自己找支持多参考的工具", "文字、图片、视频与音频"),
-            ("画面比例", "每次手动设置", "一键切换 21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16"),
-            ("上手门槛", "每个平台都要重注册", "最高领 **1,300 免费积分**"),
+            ("提示词", "展开并复制文本", "粘贴进视频生成框"),
+            ("素材", "确认预览用的模型", "订阅用户可给 V6 Max 一段描述或一张首帧图"),
         ),
         "目录",
         (
@@ -370,9 +341,8 @@ LABELS = {
 }
 
 
-def freebeat_url(prompt_id=None):
-    query = {"prompt_id": prompt_id} if prompt_id else {}
-    query.update(utm_source="github", utm_medium="awesome_repo", utm_campaign="pixverse_v7")
+def freebeat_url():
+    query = {"utm_source": "github", "utm_medium": "awesome_repo", "utm_campaign": "pixverse_v7"}
     return f"{TOOL}?{urlencode(query)}"
 
 
@@ -386,8 +356,8 @@ def code_block(prompt):
     return f"{fence}text\n{prompt}\n{fence}"
 
 
-def image_link(entry, width, prefix=""):
-    url = escape(freebeat_url(entry["id"]), quote=True)
+def image_link(entry, width, prefix="", *, href):
+    url = escape(href, quote=True)
     title = escape(entry["title"], quote=True)
     path = f"{prefix}previews/{entry['id']}.jpg"
     return f'<a href="{url}"><img src="{path}" width="{width}" alt="{title}" title="{title}"></a>'
@@ -422,13 +392,16 @@ def render_entry(entry, labels, compact, prefix=""):
     entry_id = entry["id"]
     text = entry["prompt"]
     model = entry.get("model_version", "PixVerse V6")
+    mode = entry["mode"]
+    example = MODE_NAMES[mode]
+    cta = f" · **[{labels.try_it} →]({freebeat_url()})**" if mode in STAND_IN_MODES else ""
     lines = [
         f'<a id="{entry_id}"></a>',
         f"### {escape(entry['title'])}",
         "",
-        image_link(entry, 260, prefix),
+        image_link(entry, 260, prefix, href=entry["post_url"]),
         "",
-        f"[@{entry['creator']}]({entry['post_url']}) · `{model}` · **[{labels.try_it} →]({freebeat_url(entry_id)})**",
+        f"[@{entry['creator']}]({entry['post_url']}) · `{model}` · {example}{cta}",
         "",
         "<details>",
         f"<summary>{labels.prompt}</summary>",
@@ -454,7 +427,7 @@ def render_readme(language, grouped, compact):
     lines = [language_row, "", "# Awesome PixVerse V7 Prompts", ""]
     images = hero(grouped)
     for start in range(0, len(images), 3):
-        cells = " ".join(image_link(entry, 240) for entry in images[start:start + 3])
+        cells = " ".join(image_link(entry, 240, href=f"#{entry['id']}") for entry in images[start:start + 3])
         lines.append(f'<p align="center">{cells}</p>')
     lines += [
         "",

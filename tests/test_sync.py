@@ -133,16 +133,24 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(sync.prompt_from_caption(caption), "")
         self.assertEqual(sync.prompt_from_caption("Prompt 👇\n\n" + PROMPT + "\nhttps://t.co/clip"), PROMPT)
 
-    def test_every_readme_links_each_entry_with_prompt_id(self):
+    def test_every_readme_links_gallery_and_entry_to_freebeat(self):
         _, entry = sync.choose_entry(candidate(), {}, "2026-12-08")
         for path, readme in build_readme.render_all([entry]).items():
             with self.subTest(path=path):
                 urls = re.findall(r"https://freebeat\.ai/[^\s\"\)]+", readme)
                 queries = [parse_qs(urlsplit(unescape(url)).query) for url in urls]
-                self.assertEqual(sum(q.get("prompt_id") == ["pv-flamenco-v6"] for q in queries), 3)
+                self.assertEqual(len(queries), 2)
                 self.assertTrue(all(q.get("utm_campaign") == ["pixverse_v7"] for q in queries))
                 self.assertTrue(all("pixverse-v7-ai-video-generator" in url for url in urls))
                 self.assertIn("`PixVerse V6 Max`", readme)
+
+    def test_reference_example_links_to_source(self):
+        _, entry = sync.choose_entry(candidate(), {}, "2026-12-08")
+        entry["mode"] = "reference"
+        readme = build_readme.render_all([entry])[Path("README.md")]
+        self.assertIn("Reference media", readme)
+        self.assertIn(entry["post_url"], readme)
+        self.assertNotIn("Try it on Freebeat", readme)
 
     def test_long_readmes_link_to_full_prompt(self):
         _, entry = sync.choose_entry(candidate(), {}, "2026-12-08")
@@ -165,13 +173,11 @@ class SyncTests(unittest.TestCase):
         _, entry = sync.choose_entry(candidate(), {}, "2026-12-08")
         pages = build_readme.render_all([entry])
         en = pages[Path("README.md")]
-        self.assertIn("not yet released", en)
-        self.assertIn("60-second", en)
+        self.assertIn("[PixVerse V7 Fusion recipes](V7-FUSION.md)", en)
         self.assertIn("PixVerse V6 Max", en)
         self.assertIn("Try it on Freebeat", en)
         for lang, labels in build_readme.LABELS.items():
             page = pages[build_readme.readme_path(lang)]
-            self.assertEqual(len(labels.rows), 5)
             for aspect, copy, click in labels.rows:
                 self.assertIn(f"| **{aspect}** | {copy} | {click} |", page)
 

@@ -2,25 +2,22 @@
 
 # Awesome PixVerse V7 Prompts
 
-<p align="center"><a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-ent-characters-with-ai-dance-face-finish&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-ent-characters-with-ai-dance-face-finish.jpg" width="240" alt="Classical Chinese dance tilting to a close-up smile" title="Classical Chinese dance tilting to a close-up smile"></a> <a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-24xq853961rmt0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-24xq853961rmt0cx.jpg" width="240" alt="Dancer spinning in flowing red silk at golden hour" title="Dancer spinning in flowing red silk at golden hour"></a> <a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-max-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-max-text-to-video.jpg" width="240" alt="Experimental percussion music video in a drained swimming pool" title="Experimental percussion music video in a drained swimming pool"></a></p>
-<p align="center"><a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-c-ai-video-model-review-fight-scene-c1-1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-c-ai-video-model-review-fight-scene-c1-1.jpg" width="240" alt="Rain-soaked street brawl with heavy impact" title="Rain-soaked street brawl with heavy impact"></a> <a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-ent-characters-with-ai-window-emotion-v6&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-ent-characters-with-ai-window-emotion-v6.jpg" width="240" alt="Quiet emotion at a sunlit window" title="Quiet emotion at a sunlit window"></a> <a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-rse-v6-ai-video-generator-review-bee-pov&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-rse-v6-ai-video-generator-review-bee-pov.jpg" width="240" alt="High-speed bee POV racing through a warm kitchen" title="High-speed bee POV racing through a warm kitchen"></a></p>
-<p align="center"><a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-6-ai-video-generator-review-fox-demon-v2&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-6-ai-video-generator-review-fox-demon-v2.jpg" width="240" alt="Fox demon whispering Japanese dialogue in a night alley" title="Fox demon whispering Japanese dialogue in a night alley"></a> <a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-35se57jw89rmw0d1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-35se57jw89rmw0d1.jpg" width="240" alt="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)" title="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)"></a> <a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdd-1f9&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fdd-1f9.jpg" width="240" alt="Rally car drifting a gravel forest hairpin at sunrise" title="Rally car drifting a gravel forest hairpin at sunrise"></a></p>
+<p align="center"><a href="#pv-ent-characters-with-ai-dance-face-finish"><img src="previews/pv-ent-characters-with-ai-dance-face-finish.jpg" width="240" alt="Classical Chinese dance tilting to a close-up smile" title="Classical Chinese dance tilting to a close-up smile"></a> <a href="#rep-24xq853961rmt0cx"><img src="previews/rep-24xq853961rmt0cx.jpg" width="240" alt="Dancer spinning in flowing red silk at golden hour" title="Dancer spinning in flowing red silk at golden hour"></a> <a href="#rw-v6-max-text-to-video"><img src="previews/rw-v6-max-text-to-video.jpg" width="240" alt="Experimental percussion music video in a drained swimming pool" title="Experimental percussion music video in a drained swimming pool"></a></p>
+<p align="center"><a href="#pv-c-ai-video-model-review-fight-scene-c1-1"><img src="previews/pv-c-ai-video-model-review-fight-scene-c1-1.jpg" width="240" alt="Rain-soaked street brawl with heavy impact" title="Rain-soaked street brawl with heavy impact"></a> <a href="#pv-ent-characters-with-ai-window-emotion-v6"><img src="previews/pv-ent-characters-with-ai-window-emotion-v6.jpg" width="240" alt="Quiet emotion at a sunlit window" title="Quiet emotion at a sunlit window"></a> <a href="#pv-rse-v6-ai-video-generator-review-bee-pov"><img src="previews/pv-rse-v6-ai-video-generator-review-bee-pov.jpg" width="240" alt="High-speed bee POV racing through a warm kitchen" title="High-speed bee POV racing through a warm kitchen"></a></p>
+<p align="center"><a href="#pv-6-ai-video-generator-review-fox-demon-v2"><img src="previews/pv-6-ai-video-generator-review-fox-demon-v2.jpg" width="240" alt="Fox demon whispering Japanese dialogue in a night alley" title="Fox demon whispering Japanese dialogue in a night alley"></a> <a href="#rep-35se57jw89rmw0d1"><img src="previews/rep-35se57jw89rmw0d1.jpg" width="240" alt="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)" title="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)"></a> <a href="#prmpt-01a12fdd-1f9"><img src="previews/prmpt-01a12fdd-1f9.jpg" width="240" alt="Rally car drifting a gravel forest hairpin at sunrise" title="Rally car drifting a gravel forest hairpin at sunrise"></a></p>
 
-**121 verifizierte PixVerse-Prompts aus 7 Quellen, täglich aktualisiert**
+**121 PixVerse-Prompts mit Urheberangabe aus 7 Quellen, täglich aktualisiert**
 
 **[▶ Jetzt ein Video erstellen →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
-PixVerse V7 ist angekündigt (noch nicht veröffentlicht) und soll **bis zu 60 Sekunden Video in einem Durchgang mit nativem Ton** bringen. Jeder Prompt hier läuft heute auf Freebeat mit **PixVerse V6 Max** — und ab dem Starttag direkt auf **PixVerse V7**.
+Die [PixVerse-V7-Fusion-Vorlagen](V7-FUSION.md) helfen bei Musikvideos, Tanzclips und Lyric-Videos. Zu jeder Vorschau steht das verwendete Modell. Die V7-Seite bei Freebeat nutzt derzeit **PixVerse V6 Max** für Videos aus Text oder Bild.
 
-## README vs. ein Klick in Freebeat
+## Prompts bei Freebeat verwenden
 
-|  | Aus README kopieren | Ein Klick in Freebeat |
+|  | Aus der Galerie kopieren | Bei Freebeat erstellen |
 | --- | --- | --- |
-| **Prompt** | Kopieren, einfügen, anpassen | Schon ausgefüllt, auf Erstellen klicken |
-| **Modell** | Zwischen V5 / C1 / V6 selbst wechseln | Läuft heute mit **PixVerse V6 Max**, ab Launch mit **V7** |
-| **Referenzen** | Passendes Tool selbst suchen | Text, Bild, Video und Audio |
-| **Format** | Selbst einstellen | 21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 mit einem Klick |
-| **Start** | Neues Konto bei jedem Tool | Bis zu **1.300 Gratis-Credits** |
+| **Prompt** | Text öffnen und kopieren | In den Videogenerator einfügen |
+| **Eingaben** | Modell und Beispiel ansehen | Abonnenten können Text oder ein Startbild mit V6 Max verwenden |
 
 ## Inhalt
 
@@ -41,9 +38,9 @@ PixVerse V7 ist angekündigt (noch nicht veröffentlicht) und soll **bis zu 60 S
 <a id="pv-ent-characters-with-ai-dance-face-finish"></a>
 ### Classical Chinese dance tilting to a close-up smile
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-ent-characters-with-ai-dance-face-finish&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-ent-characters-with-ai-dance-face-finish.jpg" width="260" alt="Classical Chinese dance tilting to a close-up smile" title="Classical Chinese dance tilting to a close-up smile"></a>
+<a href="https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai"><img src="previews/pv-ent-characters-with-ai-dance-face-finish.jpg" width="260" alt="Classical Chinese dance tilting to a close-up smile" title="Classical Chinese dance tilting to a close-up smile"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-ent-characters-with-ai-dance-face-finish&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -57,9 +54,9 @@ Low angle camera tilting upward as a woman in traditional Chinese dress performs
 <a id="rep-24xq853961rmt0cx"></a>
 ### Dancer spinning in flowing red silk at golden hour
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-24xq853961rmt0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-24xq853961rmt0cx.jpg" width="260" alt="Dancer spinning in flowing red silk at golden hour" title="Dancer spinning in flowing red silk at golden hour"></a>
+<a href="https://replicate.com/p/24xq853961rmt0cxpr7sjfte70"><img src="previews/rep-24xq853961rmt0cx.jpg" width="260" alt="Dancer spinning in flowing red silk at golden hour" title="Dancer spinning in flowing red silk at golden hour"></a>
 
-[@pixverse](https://replicate.com/p/24xq853961rmt0cxpr7sjfte70) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-24xq853961rmt0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/24xq853961rmt0cxpr7sjfte70) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -73,9 +70,9 @@ A vertical portrait video of a young dancer in a flowing red silk dress performi
 <a id="rw-v6-max-text-to-video"></a>
 ### Experimental percussion music video in a drained swimming pool
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-max-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-max-text-to-video.jpg" width="260" alt="Experimental percussion music video in a drained swimming pool" title="Experimental percussion music video in a drained swimming pool"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6-max/examples#text-to-video"><img src="previews/rw-v6-max-text-to-video.jpg" width="260" alt="Experimental percussion music video in a drained swimming pool" title="Experimental percussion music video in a drained swimming pool"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6-max/examples#text-to-video) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-max-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6-max/examples#text-to-video) · `PixVerse V6 Max` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -89,9 +86,9 @@ A short, widescreen performance insert for an experimental percussion music vide
 <a id="rw-v6-first-last-frame"></a>
 ### Locked-frame documentary photo to hand-colored print transition
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-first-last-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-first-last-frame.jpg" width="260" alt="Locked-frame documentary photo to hand-colored print transition" title="Locked-frame documentary photo to hand-colored print transition"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6/examples#first-last-frame"><img src="previews/rw-v6-first-last-frame.jpg" width="260" alt="Locked-frame documentary photo to hand-colored print transition" title="Locked-frame documentary photo to hand-colored print transition"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6/examples#first-last-frame) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-first-last-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6/examples#first-last-frame) · `PixVerse V6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -105,9 +102,9 @@ Create one continuous, compositionally locked style-transfer transition from the
 <a id="rw-v6-reference-to-video"></a>
 ### Electronic-flamenco single widescreen music-video performance
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-reference-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-reference-to-video.jpg" width="260" alt="Electronic-flamenco single widescreen music-video performance" title="Electronic-flamenco single widescreen music-video performance"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6/examples#reference-to-video"><img src="previews/rw-v6-reference-to-video.jpg" width="260" alt="Electronic-flamenco single widescreen music-video performance" title="Electronic-flamenco single widescreen music-video performance"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6/examples#reference-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-reference-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6/examples#reference-to-video) · `PixVerse V6` · Reference media
 
 <details>
 <summary>Prompt</summary>
@@ -127,9 +124,9 @@ Generate synchronized original audio: tense electronic flamenco at approximately
 <a id="rw-v6-video-edit"></a>
 ### Cabaret performer press-kit motion headshot retouch
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-video-edit&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-video-edit.jpg" width="260" alt="Cabaret performer press-kit motion headshot retouch" title="Cabaret performer press-kit motion headshot retouch"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6/examples#video-edit"><img src="previews/rw-v6-video-edit.jpg" width="260" alt="Cabaret performer press-kit motion headshot retouch" title="Cabaret performer press-kit motion headshot retouch"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6/examples#video-edit) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-video-edit&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6/examples#video-edit) · `PixVerse V6` · Reference media
 
 <details>
 <summary>Prompt</summary>
@@ -143,9 +140,9 @@ Transform the source into a premium motion headshot retouch for a cabaret perfor
 <a id="ws-d0c5abcc1a85"></a>
 ### Flamenco dancer erupting from stillness under center spotlight
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d0c5abcc1a85&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-d0c5abcc1a85.jpg" width="260" alt="Flamenco dancer erupting from stillness under center spotlight" title="Flamenco dancer erupting from stillness under center spotlight"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v6/text-to-video"><img src="previews/ws-d0c5abcc1a85.jpg" width="260" alt="Flamenco dancer erupting from stillness under center spotlight" title="Flamenco dancer erupting from stillness under center spotlight"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/text-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d0c5abcc1a85&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/text-to-video) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -163,9 +160,9 @@ pulled back to reveal the full stage. One continuous breath becoming fury.
 <a id="rw-v5-5-first-frame"></a>
 ### Percussionist locking eyes in a coastal music video
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-5-first-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-5-first-frame.jpg" width="260" alt="Percussionist locking eyes in a coastal music video" title="Percussionist locking eyes in a coastal music video"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5-5/examples#first-frame"><img src="previews/rw-v5-5-first-frame.jpg" width="260" alt="Percussionist locking eyes in a coastal music video" title="Percussionist locking eyes in a coastal music video"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5-5/examples#first-frame) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-5-first-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5-5/examples#first-frame) · `PixVerse V5.5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -179,9 +176,9 @@ Continue directly and naturally from the supplied opening frame as a polished mu
 <a id="ws-514b7af64769"></a>
 ### Girl playing acoustic guitar on a golden-hour rooftop
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-514b7af64769&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-514b7af64769.jpg" width="260" alt="Girl playing acoustic guitar on a golden-hour rooftop" title="Girl playing acoustic guitar on a golden-hour rooftop"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-514b7af64769.jpg" width="260" alt="Girl playing acoustic guitar on a golden-hour rooftop" title="Girl playing acoustic guitar on a golden-hour rooftop"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-514b7af64769&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -198,9 +195,9 @@ A teenage girl sitting on a rooftop at sunset, holding a guitar on her lap, gold
 <a id="pv-c-ai-video-model-review-fight-scene-c1-1"></a>
 ### Rain-soaked street brawl with heavy impact
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-c-ai-video-model-review-fight-scene-c1-1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-c-ai-video-model-review-fight-scene-c1-1.jpg" width="260" alt="Rain-soaked street brawl with heavy impact" title="Rain-soaked street brawl with heavy impact"></a>
+<a href="https://pixverse.ai/en/blog/pixverse-c1-cinematic-ai-video-model-review"><img src="previews/pv-c-ai-video-model-review-fight-scene-c1-1.jpg" width="260" alt="Rain-soaked street brawl with heavy impact" title="Rain-soaked street brawl with heavy impact"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/pixverse-c1-cinematic-ai-video-model-review) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-c-ai-video-model-review-fight-scene-c1-1&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/pixverse-c1-cinematic-ai-video-model-review) · `PixVerse C1` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -214,9 +211,9 @@ Rain-soaked street brawl, fists connecting with impact.
 <a id="prmpt-01a12fdd-438"></a>
 ### Multi-shot rainy night market street cook at flaming woks
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdd-438&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fdd-438.jpg" width="260" alt="Multi-shot rainy night market street cook at flaming woks" title="Multi-shot rainy night market street cook at flaming woks"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fdd-438.jpg" width="260" alt="Multi-shot rainy night market street cook at flaming woks" title="Multi-shot rainy night market street cook at flaming woks"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdd-438&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -230,9 +227,9 @@ A multi-shot sequence at a night market in the rain. Start with a wide shot of a
 <a id="prmpt-01a12fdc-802"></a>
 ### Dapple-grey horse cantering through coastal spray
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdc-802&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fdc-802.jpg" width="260" alt="Dapple-grey horse cantering through coastal spray" title="Dapple-grey horse cantering through coastal spray"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fdc-802.jpg" width="260" alt="Dapple-grey horse cantering through coastal spray" title="Dapple-grey horse cantering through coastal spray"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdc-802&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -246,9 +243,9 @@ The horse canters on from left to right, spray flying from its hooves, the rider
 <a id="prmpt-01a12fdc-d2a"></a>
 ### Multi-shot horse and rider cutting to hoof-level spray
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdc-d2a&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fdc-d2a.jpg" width="260" alt="Multi-shot horse and rider cutting to hoof-level spray" title="Multi-shot horse and rider cutting to hoof-level spray"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fdc-d2a.jpg" width="260" alt="Multi-shot horse and rider cutting to hoof-level spray" title="Multi-shot horse and rider cutting to hoof-level spray"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdc-d2a&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -262,9 +259,9 @@ Start with the horse and rider from the first frame. Cut to a low shot at ground
 <a id="rep-s4ty7b5jdnrmt0cx"></a>
 ### Slow turn and smile under rain and shifting neon
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-s4ty7b5jdnrmt0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-s4ty7b5jdnrmt0cx.jpg" width="260" alt="Slow turn and smile under rain and shifting neon" title="Slow turn and smile under rain and shifting neon"></a>
+<a href="https://replicate.com/p/s4ty7b5jdnrmt0cxpr9vqnt844"><img src="previews/rep-s4ty7b5jdnrmt0cx.jpg" width="260" alt="Slow turn and smile under rain and shifting neon" title="Slow turn and smile under rain and shifting neon"></a>
 
-[@pixverse](https://replicate.com/p/s4ty7b5jdnrmt0cxpr9vqnt844) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-s4ty7b5jdnrmt0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/s4ty7b5jdnrmt0cxpr9vqnt844) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -278,9 +275,9 @@ She slowly turns her head toward the camera and smiles, rain droplets falling ge
 <a id="rep-tza9nqrnx1rmt0cx"></a>
 ### Formula 1 car tearing through a rain-slicked Tokyo night
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-tza9nqrnx1rmt0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-tza9nqrnx1rmt0cx.jpg" width="260" alt="Formula 1 car tearing through a rain-slicked Tokyo night" title="Formula 1 car tearing through a rain-slicked Tokyo night"></a>
+<a href="https://replicate.com/p/tza9nqrnx1rmt0cxpr8t4761yr"><img src="previews/rep-tza9nqrnx1rmt0cx.jpg" width="260" alt="Formula 1 car tearing through a rain-slicked Tokyo night" title="Formula 1 car tearing through a rain-slicked Tokyo night"></a>
 
-[@pixverse](https://replicate.com/p/tza9nqrnx1rmt0cxpr8t4761yr) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-tza9nqrnx1rmt0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/tza9nqrnx1rmt0cxpr8t4761yr) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -294,9 +291,9 @@ Cinematic wide shot of a Formula 1 car racing through a rain-slicked neon-lit To
 <a id="prmpt-01a13037-720"></a>
 ### Sunset ceramic studio follow-up keeping potter and bowl
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a13037-720&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a13037-720.jpg" width="260" alt="Sunset ceramic studio follow-up keeping potter and bowl" title="Sunset ceramic studio follow-up keeping potter and bowl"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a13037-720.jpg" width="260" alt="Sunset ceramic studio follow-up keeping potter and bowl" title="Sunset ceramic studio follow-up keeping potter and bowl"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a13037-720&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -310,9 +307,9 @@ The same potter, studio and camera as in the first image, now at sunset: she sit
 <a id="rw-v6-max-first-frame"></a>
 ### Locked low-angle morning scene against pale celadon walls
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-max-first-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-max-first-frame.jpg" width="260" alt="Locked low-angle morning scene against pale celadon walls" title="Locked low-angle morning scene against pale celadon walls"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6-max/examples#first-frame"><img src="previews/rw-v6-max-first-frame.jpg" width="260" alt="Locked low-angle morning scene against pale celadon walls" title="Locked low-angle morning scene against pale celadon walls"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6-max/examples#first-frame) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-max-first-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6-max/examples#first-frame) · `PixVerse V6 Max` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -326,9 +323,9 @@ Continue directly from the supplied first frame. Keep the locked low camera, ful
 <a id="prmpt-01a12fde-dfc"></a>
 ### Windy morning ferry deck portrait keeping reference identity
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fde-dfc&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fde-dfc.jpg" width="260" alt="Windy morning ferry deck portrait keeping reference identity" title="Windy morning ferry deck portrait keeping reference identity"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fde-dfc.jpg" width="260" alt="Windy morning ferry deck portrait keeping reference identity" title="Windy morning ferry deck portrait keeping reference identity"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fde-dfc&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Reference media
 
 <details>
 <summary>Prompt</summary>
@@ -342,9 +339,9 @@ The person in the first image stands on the deck of a ferry on a windy morning, 
 <a id="pd-69-6gr9gn1yw"></a>
 ### Vintage train arriving at a steam-filled station at dawn
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-69-6gr9gn1yw&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pd-69-6gr9gn1yw.jpg" width="260" alt="Vintage train arriving at a steam-filled station at dawn" title="Vintage train arriving at a steam-filled station at dawn"></a>
+<a href="https://pixeldojo.ai/guides/pixverse-v6-prompting-guide"><img src="previews/pd-69-6gr9gn1yw.jpg" width="260" alt="Vintage train arriving at a steam-filled station at dawn" title="Vintage train arriving at a steam-filled station at dawn"></a>
 
-[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-69-6gr9gn1yw&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -358,9 +355,9 @@ Slow tracking shot of a vintage train pulling into a steam-filled station at daw
 <a id="pd-44-erc2xbz7z"></a>
 ### Vertical boardwalk skateboarder ollie follow shot
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-44-erc2xbz7z&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pd-44-erc2xbz7z.jpg" width="260" alt="Vertical boardwalk skateboarder ollie follow shot" title="Vertical boardwalk skateboarder ollie follow shot"></a>
+<a href="https://pixeldojo.ai/guides/pixverse-v6-prompting-guide"><img src="previews/pd-44-erc2xbz7z.jpg" width="260" alt="Vertical boardwalk skateboarder ollie follow shot" title="Vertical boardwalk skateboarder ollie follow shot"></a>
 
-[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-44-erc2xbz7z&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -374,9 +371,9 @@ Vertical handheld follow shot of a handsome skateboarder in his late twenties ol
 <a id="pd-69-bgxe86iqi"></a>
 ### Multi-clip kitchen sequence from flaming wok to plated bowl
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-69-bgxe86iqi&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pd-69-bgxe86iqi.jpg" width="260" alt="Multi-clip kitchen sequence from flaming wok to plated bowl" title="Multi-clip kitchen sequence from flaming wok to plated bowl"></a>
+<a href="https://pixeldojo.ai/guides/pixverse-v6-prompting-guide"><img src="previews/pd-69-bgxe86iqi.jpg" width="260" alt="Multi-clip kitchen sequence from flaming wok to plated bowl" title="Multi-clip kitchen sequence from flaming wok to plated bowl"></a>
 
-[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-69-bgxe86iqi&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -390,9 +387,9 @@ Start with a wide shot of a busy kitchen. Cut to the chef tossing noodles in a f
 <a id="ws-87fb2cb75e8c"></a>
 ### Couple laughing over matching clay cups at the wheel
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-87fb2cb75e8c&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-87fb2cb75e8c.jpg" width="260" alt="Couple laughing over matching clay cups at the wheel" title="Couple laughing over matching clay cups at the wheel"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v6-max/image-to-video"><img src="previews/ws-87fb2cb75e8c.jpg" width="260" alt="Couple laughing over matching clay cups at the wheel" title="Couple laughing over matching clay cups at the wheel"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6-max/image-to-video) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-87fb2cb75e8c&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6-max/image-to-video) · `PixVerse V6 Max` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -414,9 +411,9 @@ Romantic artisan comedy, natural expressions, realistic clay movement, gentle ci
 <a id="ws-d7910e6a7bc9"></a>
 ### Joyful family of four playing on a sunlit sandy beach
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d7910e6a7bc9&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-d7910e6a7bc9.jpg" width="260" alt="Joyful family of four playing on a sunlit sandy beach" title="Joyful family of four playing on a sunlit sandy beach"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v6/image-to-video"><img src="previews/ws-d7910e6a7bc9.jpg" width="260" alt="Joyful family of four playing on a sunlit sandy beach" title="Joyful family of four playing on a sunlit sandy beach"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/image-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d7910e6a7bc9&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/image-to-video) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -430,9 +427,9 @@ A joyful family of four playing on a sunny sandy beach. The mother, wearing a wh
 <a id="ws-2faea49a2095"></a>
 ### Candlelit bunker letter written amid distant flashes
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2faea49a2095&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-2faea49a2095.jpg" width="260" alt="Candlelit bunker letter written amid distant flashes" title="Candlelit bunker letter written amid distant flashes"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video"><img src="previews/ws-2faea49a2095.jpg" width="260" alt="Candlelit bunker letter written amid distant flashes" title="Candlelit bunker letter written amid distant flashes"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2faea49a2095&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video) · `PixVerse C1` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -446,9 +443,9 @@ A WWII soldier sits alone in a crumbling stone bunker lit by a single candle, wr
 <a id="fal-v6-image-to-video"></a>
 ### Woman in trailing emerald velvet walking across concrete
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-image-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-v6-image-to-video.jpg" width="260" alt="Woman in trailing emerald velvet walking across concrete" title="Woman in trailing emerald velvet walking across concrete"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/v6/image-to-video"><img src="previews/fal-v6-image-to-video.jpg" width="260" alt="Woman in trailing emerald velvet walking across concrete" title="Woman in trailing emerald velvet walking across concrete"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/v6/image-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-image-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/v6/image-to-video) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -462,9 +459,9 @@ The woman begins a slow, deliberate walk forward across the concrete floor. The 
 <a id="fal-c1-image-to-video"></a>
 ### Tribal warrior in iridescent scale and bone armor
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-image-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-c1-image-to-video.jpg" width="260" alt="Tribal warrior in iridescent scale and bone armor" title="Tribal warrior in iridescent scale and bone armor"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/c1/image-to-video"><img src="previews/fal-c1-image-to-video.jpg" width="260" alt="Tribal warrior in iridescent scale and bone armor" title="Tribal warrior in iridescent scale and bone armor"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/c1/image-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-image-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/c1/image-to-video) · `PixVerse C1` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -478,9 +475,9 @@ A tribal warrior character with asymmetrical armor crafted from scavenged materi
 <a id="rep-dydwnvr56drme0cr"></a>
 ### Rooftop garden oasis above twinkling city lights
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-dydwnvr56drme0cr&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-dydwnvr56drme0cr.jpg" width="260" alt="Rooftop garden oasis above twinkling city lights" title="Rooftop garden oasis above twinkling city lights"></a>
+<a href="https://replicate.com/p/dydwnvr56drme0crxj88jqkvpg"><img src="previews/rep-dydwnvr56drme0cr.jpg" width="260" alt="Rooftop garden oasis above twinkling city lights" title="Rooftop garden oasis above twinkling city lights"></a>
 
-[@pixverse](https://replicate.com/p/dydwnvr56drme0crxj88jqkvpg) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-dydwnvr56drme0cr&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/dydwnvr56drme0crxj88jqkvpg) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -494,9 +491,9 @@ Rooftop garden oasis above a bustling metropolis, city lights twinkling beyond t
 <a id="ws-57e13aaacbbd"></a>
 ### Vertical cozy cafe barista pouring latte art
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-57e13aaacbbd&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-57e13aaacbbd.jpg" width="260" alt="Vertical cozy cafe barista pouring latte art" title="Vertical cozy cafe barista pouring latte art"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.6/text-to-video"><img src="previews/ws-57e13aaacbbd.jpg" width="260" alt="Vertical cozy cafe barista pouring latte art" title="Vertical cozy cafe barista pouring latte art"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/text-to-video) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-57e13aaacbbd&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/text-to-video) · `PixVerse V5.6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -515,9 +512,9 @@ Constraints: no scene cuts, no text.
 <a id="ws-1382940fefad"></a>
 ### Sunlit classroom window study close-up
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-1382940fefad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-1382940fefad.jpg" width="260" alt="Sunlit classroom window study close-up" title="Sunlit classroom window study close-up"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-1382940fefad.jpg" width="260" alt="Sunlit classroom window study close-up" title="Sunlit classroom window study close-up"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-1382940fefad&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -531,9 +528,9 @@ A young man sitting by a classroom window, sunlight streaming through, open note
 <a id="ws-2670d5385191"></a>
 ### Rooftop silhouette overlooking a glowing dusk skyline
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2670d5385191&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-2670d5385191.jpg" width="260" alt="Rooftop silhouette overlooking a glowing dusk skyline" title="Rooftop silhouette overlooking a glowing dusk skyline"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-2670d5385191.jpg" width="260" alt="Rooftop silhouette overlooking a glowing dusk skyline" title="Rooftop silhouette overlooking a glowing dusk skyline"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2670d5385191&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -547,9 +544,9 @@ A young man standing on a rooftop overlooking a city skyline at dusk, neon light
 <a id="ws-2847ecf41249"></a>
 ### Hilltop deep breath with arms open to the wind
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2847ecf41249&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-2847ecf41249.jpg" width="260" alt="Hilltop deep breath with arms open to the wind" title="Hilltop deep breath with arms open to the wind"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-2847ecf41249.jpg" width="260" alt="Hilltop deep breath with arms open to the wind" title="Hilltop deep breath with arms open to the wind"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2847ecf41249&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -563,9 +560,9 @@ A young man stands at the top of a hill, wind brushing against his clothes. He o
 <a id="ws-337da145fe4d"></a>
 ### Teenage runner bathed in golden light on a school track
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-337da145fe4d&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-337da145fe4d.jpg" width="260" alt="Teenage runner bathed in golden light on a school track" title="Teenage runner bathed in golden light on a school track"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-337da145fe4d.jpg" width="260" alt="Teenage runner bathed in golden light on a school track" title="Teenage runner bathed in golden light on a school track"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-337da145fe4d&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -579,9 +576,9 @@ A teenage boy standing on a school track field, sunlight casting a warm glow on 
 <a id="ws-3792b7166e16"></a>
 ### Quiet study beside a tall sunlit library window
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-3792b7166e16&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-3792b7166e16.jpg" width="260" alt="Quiet study beside a tall sunlit library window" title="Quiet study beside a tall sunlit library window"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-3792b7166e16.jpg" width="260" alt="Quiet study beside a tall sunlit library window" title="Quiet study beside a tall sunlit library window"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-3792b7166e16&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -595,9 +592,9 @@ A young man sits by a tall window in a library, sunlight streaming across the de
 <a id="ws-3a645115bd9f"></a>
 ### Black-and-white studio portrait on a vintage leather chair
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-3a645115bd9f&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-3a645115bd9f.jpg" width="260" alt="Black-and-white studio portrait on a vintage leather chair" title="Black-and-white studio portrait on a vintage leather chair"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-3a645115bd9f.jpg" width="260" alt="Black-and-white studio portrait on a vintage leather chair" title="Black-and-white studio portrait on a vintage leather chair"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-3a645115bd9f&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -611,9 +608,9 @@ A young man sits on a vintage leather chair in a photography studio, shot entire
 <a id="ws-574d5ed2c967"></a>
 ### Evening gown on a rocky cliff beneath a starry sky
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-574d5ed2c967&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-574d5ed2c967.jpg" width="260" alt="Evening gown on a rocky cliff beneath a starry sky" title="Evening gown on a rocky cliff beneath a starry sky"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-574d5ed2c967.jpg" width="260" alt="Evening gown on a rocky cliff beneath a starry sky" title="Evening gown on a rocky cliff beneath a starry sky"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-574d5ed2c967&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -627,9 +624,9 @@ A young woman in an elegant evening gown stands on a rocky cliff at night, the s
 <a id="ws-83ba5b0d4e04"></a>
 ### Glowing jellyfish drifting through an endless galaxy
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-83ba5b0d4e04&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-83ba5b0d4e04.jpg" width="260" alt="Glowing jellyfish drifting through an endless galaxy" title="Glowing jellyfish drifting through an endless galaxy"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-83ba5b0d4e04.jpg" width="260" alt="Glowing jellyfish drifting through an endless galaxy" title="Glowing jellyfish drifting through an endless galaxy"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-83ba5b0d4e04&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -643,9 +640,9 @@ A glowing jellyfish floating through an endless galaxy, stars twinkling in the b
 <a id="ws-a1e764ac0d34"></a>
 ### Street-style curly-haired girl enjoying ice cream in the city
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-a1e764ac0d34&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-a1e764ac0d34.jpg" width="260" alt="Street-style curly-haired girl enjoying ice cream in the city" title="Street-style curly-haired girl enjoying ice cream in the city"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-a1e764ac0d34.jpg" width="260" alt="Street-style curly-haired girl enjoying ice cream in the city" title="Street-style curly-haired girl enjoying ice cream in the city"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-a1e764ac0d34&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -659,9 +656,9 @@ A young write girl with curly hair eating ice cream, colorful city background, r
 <a id="ws-cb169d7192d6"></a>
 ### Girl holding a vintage camera in golden park lens flare
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-cb169d7192d6&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-cb169d7192d6.jpg" width="260" alt="Girl holding a vintage camera in golden park lens flare" title="Girl holding a vintage camera in golden park lens flare"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-cb169d7192d6.jpg" width="260" alt="Girl holding a vintage camera in golden park lens flare" title="Girl holding a vintage camera in golden park lens flare"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-cb169d7192d6&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -675,9 +672,9 @@ A young girl holding a vintage camera in her hands, standing in a park under gol
 <a id="ws-f248e7c30279"></a>
 ### Sunrise bicycle ride down a quiet tree-lined road
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-f248e7c30279&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-f248e7c30279.jpg" width="260" alt="Sunrise bicycle ride down a quiet tree-lined road" title="Sunrise bicycle ride down a quiet tree-lined road"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-f248e7c30279.jpg" width="260" alt="Sunrise bicycle ride down a quiet tree-lined road" title="Sunrise bicycle ride down a quiet tree-lined road"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-f248e7c30279&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -694,9 +691,9 @@ A young man rides a bicycle along a quiet tree-lined road at sunrise, golden ray
 <a id="pv-ent-characters-with-ai-window-emotion-v6"></a>
 ### Quiet emotion at a sunlit window
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-ent-characters-with-ai-window-emotion-v6&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-ent-characters-with-ai-window-emotion-v6.jpg" width="260" alt="Quiet emotion at a sunlit window" title="Quiet emotion at a sunlit window"></a>
+<a href="https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai"><img src="previews/pv-ent-characters-with-ai-window-emotion-v6.jpg" width="260" alt="Quiet emotion at a sunlit window" title="Quiet emotion at a sunlit window"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-ent-characters-with-ai-window-emotion-v6&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -710,9 +707,9 @@ A young woman stands by a window, looking through the glass at the world outside
 <a id="pv-nt-characters-with-ai-fan-sad-expression"></a>
 ### Tears behind a folding fan
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-nt-characters-with-ai-fan-sad-expression&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-nt-characters-with-ai-fan-sad-expression.jpg" width="260" alt="Tears behind a folding fan" title="Tears behind a folding fan"></a>
+<a href="https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai"><img src="previews/pv-nt-characters-with-ai-fan-sad-expression.jpg" width="260" alt="Tears behind a folding fan" title="Tears behind a folding fan"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-nt-characters-with-ai-fan-sad-expression&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/how-to-create-consistent-characters-with-ai) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -726,9 +723,9 @@ A girl furrows her brow, deeply sad. Tears slowly roll from both eyes. She hides
 <a id="rep-ccem4y3fcnrmt0d1"></a>
 ### Two-character night drama in a rain-streaked 2 AM diner
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ccem4y3fcnrmt0d1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-ccem4y3fcnrmt0d1.jpg" width="260" alt="Two-character night drama in a rain-streaked 2 AM diner" title="Two-character night drama in a rain-streaked 2 AM diner"></a>
+<a href="https://replicate.com/p/ccem4y3fcnrmt0d1c1jbtnr2yc"><img src="previews/rep-ccem4y3fcnrmt0d1.jpg" width="260" alt="Two-character night drama in a rain-streaked 2 AM diner" title="Two-character night drama in a rain-streaked 2 AM diner"></a>
 
-[@pixverse](https://replicate.com/p/ccem4y3fcnrmt0d1c1jbtnr2yc) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ccem4y3fcnrmt0d1&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/ccem4y3fcnrmt0d1c1jbtnr2yc) · `PixVerse V6 Max` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -742,9 +739,9 @@ Short drama, two characters, cinematic night interior. Shot 1: medium two-shot i
 <a id="rep-n3y49fgxb1rmt0cx"></a>
 ### Backlit close-up of a woman laughing with tears of joy
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-n3y49fgxb1rmt0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-n3y49fgxb1rmt0cx.jpg" width="260" alt="Backlit close-up of a woman laughing with tears of joy" title="Backlit close-up of a woman laughing with tears of joy"></a>
+<a href="https://replicate.com/p/n3y49fgxb1rmt0cxpr8t0qn0sg"><img src="previews/rep-n3y49fgxb1rmt0cx.jpg" width="260" alt="Backlit close-up of a woman laughing with tears of joy" title="Backlit close-up of a woman laughing with tears of joy"></a>
 
-[@pixverse](https://replicate.com/p/n3y49fgxb1rmt0cxpr8t0qn0sg) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-n3y49fgxb1rmt0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/n3y49fgxb1rmt0cxpr8t0qn0sg) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -758,9 +755,9 @@ A dramatic close-up of a woman laughing with pure joy, tears of happiness in her
 <a id="rw-v6-text-to-video"></a>
 ### Harbor pilot motion headshot on a ship bridge at blue hour
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-text-to-video.jpg" width="260" alt="Harbor pilot motion headshot on a ship bridge at blue hour" title="Harbor pilot motion headshot on a ship bridge at blue hour"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6/examples#text-to-video"><img src="previews/rw-v6-text-to-video.jpg" width="260" alt="Harbor pilot motion headshot on a ship bridge at blue hour" title="Harbor pilot motion headshot on a ship bridge at blue hour"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6/examples#text-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6/examples#text-to-video) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -774,9 +771,9 @@ Create a premium professional motion headshot of a 58-year-old Filipina woman wh
 <a id="ws-5e7a62f0aca9"></a>
 ### Trench-coat sprint through a rain-drenched Tokyo neon alley
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5e7a62f0aca9&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-5e7a62f0aca9.jpg" width="260" alt="Trench-coat sprint through a rain-drenched Tokyo neon alley" title="Trench-coat sprint through a rain-drenched Tokyo neon alley"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video"><img src="previews/ws-5e7a62f0aca9.jpg" width="260" alt="Trench-coat sprint through a rain-drenched Tokyo neon alley" title="Trench-coat sprint through a rain-drenched Tokyo neon alley"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5e7a62f0aca9&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video) · `PixVerse C1` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -790,9 +787,9 @@ A young woman in a soaked trench coat sprints through a rain-drenched neon-lit a
 <a id="ws-af8fcf042708"></a>
 ### Lone wanderer walking down a cracked highway into a storm
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-af8fcf042708&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-af8fcf042708.jpg" width="260" alt="Lone wanderer walking down a cracked highway into a storm" title="Lone wanderer walking down a cracked highway into a storm"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-c1/image-to-video"><img src="previews/ws-af8fcf042708.jpg" width="260" alt="Lone wanderer walking down a cracked highway into a storm" title="Lone wanderer walking down a cracked highway into a storm"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/image-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-af8fcf042708&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/image-to-video) · `PixVerse C1` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -806,9 +803,9 @@ The wanderer begins walking forward down the cracked highway toward the storm, d
 <a id="rw-v5-6-text-to-video"></a>
 ### Talking-head science update inside an Antarctic ice-core archive
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-6-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-6-text-to-video.jpg" width="260" alt="Talking-head science update inside an Antarctic ice-core archive" title="Talking-head science update inside an Antarctic ice-core archive"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5-6/examples#text-to-video"><img src="previews/rw-v5-6-text-to-video.jpg" width="260" alt="Talking-head science update inside an Antarctic ice-core archive" title="Talking-head science update inside an Antarctic ice-core archive"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5-6/examples#text-to-video) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-6-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5-6/examples#text-to-video) · `PixVerse V5.6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -822,9 +819,9 @@ A single uninterrupted 10-second talking-head science update inside an Antarctic
 <a id="rw-v5-5-text-to-video"></a>
 ### Forensic entomology prestige docuseries title sequence
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-5-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-5-text-to-video.jpg" width="260" alt="Forensic entomology prestige docuseries title sequence" title="Forensic entomology prestige docuseries title sequence"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5-5/examples#text-to-video"><img src="previews/rw-v5-5-text-to-video.jpg" width="260" alt="Forensic entomology prestige docuseries title sequence" title="Forensic entomology prestige docuseries title sequence"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5-5/examples#text-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-5-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5-5/examples#text-to-video) · `PixVerse V5.5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -838,9 +835,9 @@ Create a cinematic 5-second portrait title sequence for a prestige forensic ento
 <a id="ws-1ee1c9843302"></a>
 ### Two men in navy suits smiling across a marble bar
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-1ee1c9843302&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-1ee1c9843302.jpg" width="260" alt="Two men in navy suits smiling across a marble bar" title="Two men in navy suits smiling across a marble bar"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.6/image-to-video"><img src="previews/ws-1ee1c9843302.jpg" width="260" alt="Two men in navy suits smiling across a marble bar" title="Two men in navy suits smiling across a marble bar"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/image-to-video) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-1ee1c9843302&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/image-to-video) · `PixVerse V5.6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -854,9 +851,9 @@ A warm, intimate portrait of two young men in dark navy suits and white dress sh
 <a id="ws-2dc997c10501"></a>
 ### Subtle human portrait micro-movements and natural blink
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2dc997c10501&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-2dc997c10501.jpg" width="260" alt="Subtle human portrait micro-movements and natural blink" title="Subtle human portrait micro-movements and natural blink"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.6/image-to-video"><img src="previews/ws-2dc997c10501.jpg" width="260" alt="Subtle human portrait micro-movements and natural blink" title="Subtle human portrait micro-movements and natural blink"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/image-to-video) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-2dc997c10501&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/image-to-video) · `PixVerse V5.6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -875,9 +872,9 @@ Style: cinematic realism, smooth motion, no jitter.
 <a id="ws-5b7f76d46970"></a>
 ### Barefoot walk along a golden sunset shoreline
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5b7f76d46970&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-5b7f76d46970.jpg" width="260" alt="Barefoot walk along a golden sunset shoreline" title="Barefoot walk along a golden sunset shoreline"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-5b7f76d46970.jpg" width="260" alt="Barefoot walk along a golden sunset shoreline" title="Barefoot walk along a golden sunset shoreline"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5b7f76d46970&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -891,9 +888,9 @@ A young man stands barefoot on the beach during sunset, the golden sky reflectin
 <a id="ws-77ebf0795b84"></a>
 ### Teenager overlooking flickering dusk city lights
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-77ebf0795b84&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-77ebf0795b84.jpg" width="260" alt="Teenager overlooking flickering dusk city lights" title="Teenager overlooking flickering dusk city lights"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-77ebf0795b84.jpg" width="260" alt="Teenager overlooking flickering dusk city lights" title="Teenager overlooking flickering dusk city lights"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-77ebf0795b84&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -907,9 +904,9 @@ A teenage boy stands on a rooftop at dusk, city lights flickering below. He take
 <a id="ws-934853fb2843"></a>
 ### Outdoor sunlit group portrait conversation
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-934853fb2843&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-934853fb2843.jpg" width="260" alt="Outdoor sunlit group portrait conversation" title="Outdoor sunlit group portrait conversation"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-934853fb2843.jpg" width="260" alt="Outdoor sunlit group portrait conversation" title="Outdoor sunlit group portrait conversation"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-934853fb2843&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -923,9 +920,9 @@ Cinematic realistic photo of Rev. Martin Luther King smiling with his hand on Ch
 <a id="ws-c42373662bb0"></a>
 ### Close-up of a curly-haired woman breaking into a surprised smile
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-c42373662bb0&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-c42373662bb0.jpg" width="260" alt="Close-up of a curly-haired woman breaking into a surprised smile" title="Close-up of a curly-haired woman breaking into a surprised smile"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-c42373662bb0.jpg" width="260" alt="Close-up of a curly-haired woman breaking into a surprised smile" title="Close-up of a curly-haired woman breaking into a surprised smile"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-c42373662bb0&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -942,9 +939,9 @@ a realistic and beautiful close-up of a young woman with long, curly brown hair.
 <a id="pv-rse-v6-ai-video-generator-review-bee-pov"></a>
 ### High-speed bee POV racing through a warm kitchen
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-rse-v6-ai-video-generator-review-bee-pov&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-rse-v6-ai-video-generator-review-bee-pov.jpg" width="260" alt="High-speed bee POV racing through a warm kitchen" title="High-speed bee POV racing through a warm kitchen"></a>
+<a href="https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review"><img src="previews/pv-rse-v6-ai-video-generator-review-bee-pov.jpg" width="260" alt="High-speed bee POV racing through a warm kitchen" title="High-speed bee POV racing through a warm kitchen"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-rse-v6-ai-video-generator-review-bee-pov&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -958,9 +955,9 @@ Fast bee POV, tilted camera movement, strong motion blur, kitchen objects passin
 <a id="prmpt-01a13015-568"></a>
 ### Locked-off oak tree time-lapse from summer to deep winter
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a13015-568&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a13015-568.jpg" width="260" alt="Locked-off oak tree time-lapse from summer to deep winter" title="Locked-off oak tree time-lapse from summer to deep winter"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a13015-568.jpg" width="260" alt="Locked-off oak tree time-lapse from summer to deep winter" title="Locked-off oak tree time-lapse from summer to deep winter"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a13015-568&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -974,9 +971,9 @@ A slow, even time-lapse of the seasons in one continuous locked-off shot, from t
 <a id="rep-rdjph7hdk1rmr0cx"></a>
 ### Ceramic vase shattering on tile in slow motion
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-rdjph7hdk1rmr0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-rdjph7hdk1rmr0cx.jpg" width="260" alt="Ceramic vase shattering on tile in slow motion" title="Ceramic vase shattering on tile in slow motion"></a>
+<a href="https://replicate.com/p/rdjph7hdk1rmr0cxpr8s2hdtbw"><img src="previews/rep-rdjph7hdk1rmr0cx.jpg" width="260" alt="Ceramic vase shattering on tile in slow motion" title="Ceramic vase shattering on tile in slow motion"></a>
 
-[@pixverse](https://replicate.com/p/rdjph7hdk1rmr0cxpr8s2hdtbw) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-rdjph7hdk1rmr0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/rdjph7hdk1rmr0cxpr8s2hdtbw) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -990,9 +987,9 @@ A ceramic vase falls from a marble countertop in slow motion, shattering into do
 <a id="rep-ztyd1kqy4hrmr0cx"></a>
 ### Time-lapse sprout blooming into a sunflower
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ztyd1kqy4hrmr0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-ztyd1kqy4hrmr0cx.jpg" width="260" alt="Time-lapse sprout blooming into a sunflower" title="Time-lapse sprout blooming into a sunflower"></a>
+<a href="https://replicate.com/p/ztyd1kqy4hrmr0cxpra9y9s48r"><img src="previews/rep-ztyd1kqy4hrmr0cx.jpg" width="260" alt="Time-lapse sprout blooming into a sunflower" title="Time-lapse sprout blooming into a sunflower"></a>
 
-[@pixverse](https://replicate.com/p/ztyd1kqy4hrmr0cxpra9y9s48r) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ztyd1kqy4hrmr0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/ztyd1kqy4hrmr0cxpra9y9s48r) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1006,9 +1003,9 @@ Time-lapse: a small sprout grows rapidly into a fully bloomed sunflower reaching
 <a id="prmpt-01a13039-d05"></a>
 ### Multi-shot ceramic bowl shaped from wet clay to glazed finish
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a13039-d05&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a13039-d05.jpg" width="260" alt="Multi-shot ceramic bowl shaped from wet clay to glazed finish" title="Multi-shot ceramic bowl shaped from wet clay to glazed finish"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a13039-d05.jpg" width="260" alt="Multi-shot ceramic bowl shaped from wet clay to glazed finish" title="Multi-shot ceramic bowl shaped from wet clay to glazed finish"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a13039-d05&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1022,9 +1019,9 @@ A multi-shot sequence of one bowl being made. Start with the potter's hands shap
 <a id="rw-v6-first-frame"></a>
 ### Generative set extension across a natural history moth drawer
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-first-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-first-frame.jpg" width="260" alt="Generative set extension across a natural history moth drawer" title="Generative set extension across a natural history moth drawer"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6/examples#first-frame"><img src="previews/rw-v6-first-frame.jpg" width="260" alt="Generative set extension across a natural history moth drawer" title="Generative set extension across a natural history moth drawer"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6/examples#first-frame) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-first-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6/examples#first-frame) · `PixVerse V6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1038,9 +1035,9 @@ Create a polished generative set-extension shot for a natural history museum exh
 <a id="rw-v6-multi-shot"></a>
 ### Belle Époque VFX multi-shot location-replacement sequence
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-multi-shot&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v6-multi-shot.jpg" width="260" alt="Belle Époque VFX multi-shot location-replacement sequence" title="Belle Époque VFX multi-shot location-replacement sequence"></a>
+<a href="https://runware.ai/docs/models/pixverse-v6/examples#multi-shot"><img src="previews/rw-v6-multi-shot.jpg" width="260" alt="Belle Époque VFX multi-shot location-replacement sequence" title="Belle Époque VFX multi-shot location-replacement sequence"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v6/examples#multi-shot) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v6-multi-shot&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v6/examples#multi-shot) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1054,9 +1051,9 @@ Create a coherent 10-second vertical VFX location-replacement sequence centered 
 <a id="ws-374a1bdad792"></a>
 ### Scene bathed in radiating golden light and flames
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-374a1bdad792&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-374a1bdad792.jpg" width="260" alt="Scene bathed in radiating golden light and flames" title="Scene bathed in radiating golden light and flames"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v6/extend"><img src="previews/ws-374a1bdad792.jpg" width="260" alt="Scene bathed in radiating golden light and flames" title="Scene bathed in radiating golden light and flames"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/extend) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-374a1bdad792&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/extend) · `PixVerse V6` · Extend a clip
 
 <details>
 <summary>Prompt</summary>
@@ -1070,9 +1067,9 @@ Radiating golden light and flames. Excessively natural. The entire scene is fill
 <a id="ws-87313a1b3893"></a>
 ### Smooth fashion outfit swap transition
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-87313a1b3893&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-87313a1b3893.jpg" width="260" alt="Smooth fashion outfit swap transition" title="Smooth fashion outfit swap transition"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v6/transition"><img src="previews/ws-87313a1b3893.jpg" width="260" alt="Smooth fashion outfit swap transition" title="Smooth fashion outfit swap transition"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/transition) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-87313a1b3893&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/transition) · `PixVerse V6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1086,9 +1083,9 @@ Change the model's clothes in the picture for a smooth transition.
 <a id="ws-d72778736f41"></a>
 ### Macro push through a water drop refracting a burning city
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d72778736f41&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-d72778736f41.jpg" width="260" alt="Macro push through a water drop refracting a burning city" title="Macro push through a water drop refracting a burning city"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v6/text-to-video"><img src="previews/ws-d72778736f41.jpg" width="260" alt="Macro push through a water drop refracting a burning city" title="Macro push through a water drop refracting a burning city"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/text-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d72778736f41&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v6/text-to-video) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1105,9 +1102,9 @@ to deep violet as the camera breaches the droplet's edge.
 <a id="fal-c1-transition"></a>
 ### Cowboy looking up at the sky before cooking a camp meal
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-transition&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-c1-transition.jpg" width="260" alt="Cowboy looking up at the sky before cooking a camp meal" title="Cowboy looking up at the sky before cooking a camp meal"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/c1/transition"><img src="previews/fal-c1-transition.jpg" width="260" alt="Cowboy looking up at the sky before cooking a camp meal" title="Cowboy looking up at the sky before cooking a camp meal"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/c1/transition) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-transition&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/c1/transition) · `PixVerse C1` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1121,9 +1118,9 @@ A cowboy man looking at the sky then slowly makes himself a meal
 <a id="ws-ca55f25fa2e1"></a>
 ### Hooded figure rising from a crouch in driving rain
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-ca55f25fa2e1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-ca55f25fa2e1.jpg" width="260" alt="Hooded figure rising from a crouch in driving rain" title="Hooded figure rising from a crouch in driving rain"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-c1/transition"><img src="previews/ws-ca55f25fa2e1.jpg" width="260" alt="Hooded figure rising from a crouch in driving rain" title="Hooded figure rising from a crouch in driving rain"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/transition) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-ca55f25fa2e1&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/transition) · `PixVerse C1` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1137,9 +1134,9 @@ She slowly rises from her crouch, turning her head with predatory precision towa
 <a id="pd-93-s9cik3yr3"></a>
 ### Daylight-to-evening room lighting push-in transition
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-93-s9cik3yr3&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pd-93-s9cik3yr3.jpg" width="260" alt="Daylight-to-evening room lighting push-in transition" title="Daylight-to-evening room lighting push-in transition"></a>
+<a href="https://pixeldojo.ai/guides/pixverse-v6-prompting-guide"><img src="previews/pd-93-s9cik3yr3.jpg" width="260" alt="Daylight-to-evening room lighting push-in transition" title="Daylight-to-evening room lighting push-in transition"></a>
 
-[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-93-s9cik3yr3&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1153,9 +1150,9 @@ The camera pushes in slowly as the room light turns from daylight to evening. Th
 <a id="fal-v6-transition"></a>
 ### Oil painting materializing layer by layer on canvas
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-transition&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-v6-transition.jpg" width="260" alt="Oil painting materializing layer by layer on canvas" title="Oil painting materializing layer by layer on canvas"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/v6/transition"><img src="previews/fal-v6-transition.jpg" width="260" alt="Oil painting materializing layer by layer on canvas" title="Oil painting materializing layer by layer on canvas"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/v6/transition) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-transition&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/v6/transition) · `PixVerse V6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1169,9 +1166,9 @@ An oilpainting getting painted automatically layer by layer without any human
 <a id="rw-v5-first-last-frame"></a>
 ### Precision documentary b-roll transition between frames
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-first-last-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-first-last-frame.jpg" width="260" alt="Precision documentary b-roll transition between frames" title="Precision documentary b-roll transition between frames"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5/examples#first-last-frame"><img src="previews/rw-v5-first-last-frame.jpg" width="260" alt="Precision documentary b-roll transition between frames" title="Precision documentary b-roll transition between frames"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5/examples#first-last-frame) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-first-last-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5/examples#first-last-frame) · `PixVerse V5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1185,9 +1182,9 @@ Create a single continuous five-second documentary b-roll shot connecting the su
 <a id="ws-22c07468e1e8"></a>
 ### Day-to-neon-night city skyline transition
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-22c07468e1e8&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-22c07468e1e8.jpg" width="260" alt="Day-to-neon-night city skyline transition" title="Day-to-neon-night city skyline transition"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition"><img src="previews/ws-22c07468e1e8.jpg" width="260" alt="Day-to-neon-night city skyline transition" title="Day-to-neon-night city skyline transition"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-22c07468e1e8&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition) · `PixVerse V5.5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1201,9 +1198,9 @@ Smoothly transition from the bright daytime city skyline in the first image to t
 <a id="ws-203d987cbda6"></a>
 ### Marble block sculpted into a living girl
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-203d987cbda6&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-203d987cbda6.jpg" width="260" alt="Marble block sculpted into a living girl" title="Marble block sculpted into a living girl"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-transition"><img src="previews/ws-203d987cbda6.jpg" width="260" alt="Marble block sculpted into a living girl" title="Marble block sculpted into a living girl"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-203d987cbda6&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1217,9 +1214,9 @@ A piece of marble was carved into a girl.
 <a id="ws-42c499efaac1"></a>
 ### Single building block multiplying into a castle
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-42c499efaac1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-42c499efaac1.jpg" width="260" alt="Single building block multiplying into a castle" title="Single building block multiplying into a castle"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-transition"><img src="previews/ws-42c499efaac1.jpg" width="260" alt="Single building block multiplying into a castle" title="Single building block multiplying into a castle"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-42c499efaac1&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1233,9 +1230,9 @@ A single building block was used to build a castle.
 <a id="ws-abc7f70f3893"></a>
 ### Trees cycling through all four seasons
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-abc7f70f3893&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-abc7f70f3893.jpg" width="260" alt="Trees cycling through all four seasons" title="Trees cycling through all four seasons"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-transition"><img src="previews/ws-abc7f70f3893.jpg" width="260" alt="Trees cycling through all four seasons" title="Trees cycling through all four seasons"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-abc7f70f3893&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1249,9 +1246,9 @@ Trees undergo changes through the four seasons of spring, summer, autumn, and wi
 <a id="ws-bc9a0034a1a3"></a>
 ### Continuous aging time-lapse from child to eighty
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-bc9a0034a1a3&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-bc9a0034a1a3.jpg" width="260" alt="Continuous aging time-lapse from child to eighty" title="Continuous aging time-lapse from child to eighty"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-transition"><img src="previews/ws-bc9a0034a1a3.jpg" width="260" alt="Continuous aging time-lapse from child to eighty" title="Continuous aging time-lapse from child to eighty"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-bc9a0034a1a3&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-transition) · `PixVerse V5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1268,9 +1265,9 @@ A child slowly grows old to 80 years old.
 <a id="pv-6-ai-video-generator-review-fox-demon-v2"></a>
 ### Fox demon whispering Japanese dialogue in a night alley
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-6-ai-video-generator-review-fox-demon-v2&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-6-ai-video-generator-review-fox-demon-v2.jpg" width="260" alt="Fox demon whispering Japanese dialogue in a night alley" title="Fox demon whispering Japanese dialogue in a night alley"></a>
+<a href="https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review"><img src="previews/pv-6-ai-video-generator-review-fox-demon-v2.jpg" width="260" alt="Fox demon whispering Japanese dialogue in a night alley" title="Fox demon whispering Japanese dialogue in a night alley"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-6-ai-video-generator-review-fox-demon-v2&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1284,9 +1281,9 @@ A male fox demon with ears and a tail. He smiles at a girl. His tail moves slowl
 <a id="pd-68-irmmvtgjm"></a>
 ### Anime woman with fluttering ribbon on a sunlit city rooftop
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-68-irmmvtgjm&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pd-68-irmmvtgjm.jpg" width="260" alt="Anime woman with fluttering ribbon on a sunlit city rooftop" title="Anime woman with fluttering ribbon on a sunlit city rooftop"></a>
+<a href="https://pixeldojo.ai/guides/pixverse-v6-prompting-guide"><img src="previews/pd-68-irmmvtgjm.jpg" width="260" alt="Anime woman with fluttering ribbon on a sunlit city rooftop" title="Anime woman with fluttering ribbon on a sunlit city rooftop"></a>
 
-[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pd-68-irmmvtgjm&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixeldojo](https://pixeldojo.ai/guides/pixverse-v6-prompting-guide) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1300,9 +1297,9 @@ Anime-style: a young woman with windswept hair stands at the edge of a sunlit ro
 <a id="ws-020b1d5421bb"></a>
 ### Anime battle mage summoning glowing blue energy
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-020b1d5421bb&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-020b1d5421bb.jpg" width="260" alt="Anime battle mage summoning glowing blue energy" title="Anime battle mage summoning glowing blue energy"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video"><img src="previews/ws-020b1d5421bb.jpg" width="260" alt="Anime battle mage summoning glowing blue energy" title="Anime battle mage summoning glowing blue energy"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-020b1d5421bb&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video) · `PixVerse V5.5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1321,9 +1318,9 @@ Sound: rising synth and orchestral music, electric crackling, a powerful impact 
 <a id="ws-03349bf2c5ba"></a>
 ### Anime girl on a breezy city rooftop illustration
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-03349bf2c5ba&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-03349bf2c5ba.jpg" width="260" alt="Anime girl on a breezy city rooftop illustration" title="Anime girl on a breezy city rooftop illustration"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video"><img src="previews/ws-03349bf2c5ba.jpg" width="260" alt="Anime girl on a breezy city rooftop illustration" title="Anime girl on a breezy city rooftop illustration"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-03349bf2c5ba&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video) · `PixVerse V5.5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1342,9 +1339,9 @@ Sound: gentle evening city ambience, distant traffic and cicadas, soft piano in 
 <a id="ws-12eba395cd6c"></a>
 ### Anime rooftop at sunset with fluttering laundry
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-12eba395cd6c&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-12eba395cd6c.jpg" width="260" alt="Anime rooftop at sunset with fluttering laundry" title="Anime rooftop at sunset with fluttering laundry"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video"><img src="previews/ws-12eba395cd6c.jpg" width="260" alt="Anime rooftop at sunset with fluttering laundry" title="Anime rooftop at sunset with fluttering laundry"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-12eba395cd6c&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video) · `PixVerse V5.5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1365,9 +1362,9 @@ Soft piano and cicadas in the background, Japanese-anime voice acting, subtle ca
 <a id="rep-35se57jw89rmw0d1"></a>
 ### Minimalist pure-cotton loungewear lifestyle spot (V6 Max)
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-35se57jw89rmw0d1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-35se57jw89rmw0d1.jpg" width="260" alt="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)" title="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)"></a>
+<a href="https://replicate.com/p/35se57jw89rmw0d1c1jafet7zw"><img src="previews/rep-35se57jw89rmw0d1.jpg" width="260" alt="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)" title="Minimalist pure-cotton loungewear lifestyle spot (V6 Max)"></a>
 
-[@pixverse](https://replicate.com/p/35se57jw89rmw0d1c1jafet7zw) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-35se57jw89rmw0d1&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/35se57jw89rmw0d1c1jafet7zw) · `PixVerse V6 Max` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1398,9 +1395,9 @@ Sound Design: No voiceover + crisp distant bird songs in the early morning, tiny
 <a id="rep-9ccrk4w1nhrmt0d1"></a>
 ### AERO running shoe multi-shot commercial
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-9ccrk4w1nhrmt0d1&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-9ccrk4w1nhrmt0d1.jpg" width="260" alt="AERO running shoe multi-shot commercial" title="AERO running shoe multi-shot commercial"></a>
+<a href="https://replicate.com/p/9ccrk4w1nhrmt0d1c1ja8yg834"><img src="previews/rep-9ccrk4w1nhrmt0d1.jpg" width="260" alt="AERO running shoe multi-shot commercial" title="AERO running shoe multi-shot commercial"></a>
 
-[@pixverse](https://replicate.com/p/9ccrk4w1nhrmt0d1c1ja8yg834) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-9ccrk4w1nhrmt0d1&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/9ccrk4w1nhrmt0d1c1ja8yg834) · `PixVerse V6 Max` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1414,9 +1411,9 @@ Premium sneaker commercial for the brand "AERO". Shot 1: macro close-up of a whi
 <a id="rep-j6cv37h331rmr0cx"></a>
 ### Chef tossing a flaming stir-fry in slow motion
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-j6cv37h331rmr0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-j6cv37h331rmr0cx.jpg" width="260" alt="Chef tossing a flaming stir-fry in slow motion" title="Chef tossing a flaming stir-fry in slow motion"></a>
+<a href="https://replicate.com/p/j6cv37h331rmr0cxpr986zxhf8"><img src="previews/rep-j6cv37h331rmr0cx.jpg" width="260" alt="Chef tossing a flaming stir-fry in slow motion" title="Chef tossing a flaming stir-fry in slow motion"></a>
 
-[@pixverse](https://replicate.com/p/j6cv37h331rmr0cxpr986zxhf8) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-j6cv37h331rmr0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/j6cv37h331rmr0cxpr986zxhf8) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1430,9 +1427,9 @@ A chef in a professional kitchen tossing a sizzling stir-fry in a wok, flames er
 <a id="rep-vv7krsswthrmw0cx"></a>
 ### Minimalist pure-cotton loungewear lifestyle spot (V6)
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-vv7krsswthrmw0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-vv7krsswthrmw0cx.jpg" width="260" alt="Minimalist pure-cotton loungewear lifestyle spot (V6)" title="Minimalist pure-cotton loungewear lifestyle spot (V6)"></a>
+<a href="https://replicate.com/p/vv7krsswthrmw0cxq9warfp400"><img src="previews/rep-vv7krsswthrmw0cx.jpg" width="260" alt="Minimalist pure-cotton loungewear lifestyle spot (V6)" title="Minimalist pure-cotton loungewear lifestyle spot (V6)"></a>
 
-[@pixverse](https://replicate.com/p/vv7krsswthrmw0cxq9warfp400) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-vv7krsswthrmw0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/vv7krsswthrmw0cxq9warfp400) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1463,9 +1460,9 @@ Sound Design: No exaggerated live-action voiceover throughout the film + Crisp d
 <a id="fal-v6-max-image-to-video"></a>
 ### Three-shot cobalt menswear campaign in warm sandstone
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-max-image-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-v6-max-image-to-video.jpg" width="260" alt="Three-shot cobalt menswear campaign in warm sandstone" title="Three-shot cobalt menswear campaign in warm sandstone"></a>
+<a href="https://fal.ai/models/pixverse/v6/max/image-to-video"><img src="previews/fal-v6-max-image-to-video.jpg" width="260" alt="Three-shot cobalt menswear campaign in warm sandstone" title="Three-shot cobalt menswear campaign in warm sandstone"></a>
 
-[@fal](https://fal.ai/models/pixverse/v6/max/image-to-video) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-max-image-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/pixverse/v6/max/image-to-video) · `PixVerse V6 Max` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1479,9 +1476,9 @@ A high-fashion menswear campaign in three connected shots, starting from the ref
 <a id="fal-v6-max-text-to-video"></a>
 ### Three-shot editorial fashion film in an ivory travertine courtyard
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-max-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-v6-max-text-to-video.jpg" width="260" alt="Three-shot editorial fashion film in an ivory travertine courtyard" title="Three-shot editorial fashion film in an ivory travertine courtyard"></a>
+<a href="https://fal.ai/models/pixverse/v6/max/text-to-video"><img src="previews/fal-v6-max-text-to-video.jpg" width="260" alt="Three-shot editorial fashion film in an ivory travertine courtyard" title="Three-shot editorial fashion film in an ivory travertine courtyard"></a>
 
-[@fal](https://fal.ai/models/pixverse/v6/max/text-to-video) · `PixVerse V6 Max` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-max-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/pixverse/v6/max/text-to-video) · `PixVerse V6 Max` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1495,9 +1492,9 @@ A high-fashion editorial film in three coherent shots, filmed in the same ivory 
 <a id="fal-c1-reference-to-video"></a>
 ### Reference-driven outfit try-on walk-in
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-reference-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-c1-reference-to-video.jpg" width="260" alt="Reference-driven outfit try-on walk-in" title="Reference-driven outfit try-on walk-in"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/c1/reference-to-video"><img src="previews/fal-c1-reference-to-video.jpg" width="260" alt="Reference-driven outfit try-on walk-in" title="Reference-driven outfit try-on walk-in"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/c1/reference-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-reference-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/c1/reference-to-video) · `PixVerse C1` · Reference media
 
 <details>
 <summary>Prompt</summary>
@@ -1511,9 +1508,9 @@ A @woman1 goes into the room to wear this @shirt1 and she come backs
 <a id="rw-v5-6-first-frame"></a>
 ### Single-shot flood-barrier engineering product demo
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-6-first-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-6-first-frame.jpg" width="260" alt="Single-shot flood-barrier engineering product demo" title="Single-shot flood-barrier engineering product demo"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5-6/examples#first-frame"><img src="previews/rw-v5-6-first-frame.jpg" width="260" alt="Single-shot flood-barrier engineering product demo" title="Single-shot flood-barrier engineering product demo"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5-6/examples#first-frame) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-6-first-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5-6/examples#first-frame) · `PixVerse V5.6` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1527,9 +1524,9 @@ Continue directly from the supplied first frame as a polished single-shot engine
 <a id="rw-v5-6-first-last-frame"></a>
 ### Continuous closed-to-deployed industrial terminal demo
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-6-first-last-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-6-first-last-frame.jpg" width="260" alt="Continuous closed-to-deployed industrial terminal demo" title="Continuous closed-to-deployed industrial terminal demo"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5-6/examples#first-last-frame"><img src="previews/rw-v5-6-first-last-frame.jpg" width="260" alt="Continuous closed-to-deployed industrial terminal demo" title="Continuous closed-to-deployed industrial terminal demo"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5-6/examples#first-last-frame) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-6-first-last-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5-6/examples#first-last-frame) · `PixVerse V5.6` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1543,9 +1540,9 @@ Create one continuous five-second industrial product demonstration connecting th
 <a id="rw-v5-first-frame"></a>
 ### Clean keyframe logo animation preserving original geometry
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-first-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-first-frame.jpg" width="260" alt="Clean keyframe logo animation preserving original geometry" title="Clean keyframe logo animation preserving original geometry"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5/examples#first-frame"><img src="previews/rw-v5-first-frame.jpg" width="260" alt="Clean keyframe logo animation preserving original geometry" title="Clean keyframe logo animation preserving original geometry"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5/examples#first-frame) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-first-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5/examples#first-frame) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1559,9 +1556,9 @@ Continue directly from the supplied first-frame logo keyframe and animate its ex
 <a id="rw-v5-text-to-video"></a>
 ### Photorealistic CGI brass backflow preventer product explainer
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-text-to-video.jpg" width="260" alt="Photorealistic CGI brass backflow preventer product explainer" title="Photorealistic CGI brass backflow preventer product explainer"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5/examples#text-to-video"><img src="previews/rw-v5-text-to-video.jpg" width="260" alt="Photorealistic CGI brass backflow preventer product explainer" title="Photorealistic CGI brass backflow preventer product explainer"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5/examples#text-to-video) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5/examples#text-to-video) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1575,9 +1572,9 @@ Single continuous photorealistic CGI product explainer for a plumbing manufactur
 <a id="rw-v5-visual-effect"></a>
 ### Couture protective beekeeping suit fashion showcase
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-visual-effect&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-visual-effect.jpg" width="260" alt="Couture protective beekeeping suit fashion showcase" title="Couture protective beekeeping suit fashion showcase"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5/examples#visual-effect"><img src="previews/rw-v5-visual-effect.jpg" width="260" alt="Couture protective beekeeping suit fashion showcase" title="Couture protective beekeeping suit fashion showcase"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5/examples#visual-effect) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-visual-effect&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5/examples#visual-effect) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1591,9 +1588,9 @@ Premium five-second fashion product showcase for a couture protective beekeeping
 <a id="ws-5b9f6afcfc5a"></a>
 ### Slow-motion espresso pour modern coffee commercial
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5b9f6afcfc5a&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-5b9f6afcfc5a.jpg" width="260" alt="Slow-motion espresso pour modern coffee commercial" title="Slow-motion espresso pour modern coffee commercial"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video"><img src="previews/ws-5b9f6afcfc5a.jpg" width="260" alt="Slow-motion espresso pour modern coffee commercial" title="Slow-motion espresso pour modern coffee commercial"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5b9f6afcfc5a&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video) · `PixVerse V5.5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1612,9 +1609,9 @@ Sound: gentle acoustic guitar, subtle coffee pouring and cup clink, soft female 
 <a id="ws-5d31a68a53df"></a>
 ### Spotlight fashion runway walk with blurred audience
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5d31a68a53df&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-5d31a68a53df.jpg" width="260" alt="Spotlight fashion runway walk with blurred audience" title="Spotlight fashion runway walk with blurred audience"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-5d31a68a53df.jpg" width="260" alt="Spotlight fashion runway walk with blurred audience" title="Spotlight fashion runway walk with blurred audience"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-5d31a68a53df&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1628,9 +1625,9 @@ A young woman walking gracefully on a fashion runway, wearing a modern elegant o
 <a id="ws-7e46b48a7119"></a>
 ### Flowing designer fabric on a golden sunset beach
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-7e46b48a7119&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-7e46b48a7119.jpg" width="260" alt="Flowing designer fabric on a golden sunset beach" title="Flowing designer fabric on a golden sunset beach"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-7e46b48a7119.jpg" width="260" alt="Flowing designer fabric on a golden sunset beach" title="Flowing designer fabric on a golden sunset beach"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-7e46b48a7119&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1644,9 +1641,9 @@ A model stands barefoot on the shoreline, wearing flowing designer fabric that m
 <a id="ws-bb12812b0c86"></a>
 ### Low-angle tailored suit walk down a glossy white runway
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-bb12812b0c86&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-bb12812b0c86.jpg" width="260" alt="Low-angle tailored suit walk down a glossy white runway" title="Low-angle tailored suit walk down a glossy white runway"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-bb12812b0c86.jpg" width="260" alt="Low-angle tailored suit walk down a glossy white runway" title="Low-angle tailored suit walk down a glossy white runway"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-bb12812b0c86&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1663,9 +1660,9 @@ A young man in a tailored suit walks calmly down a glossy runway under bright wh
 <a id="prmpt-01a12fdd-1f9"></a>
 ### Rally car drifting a gravel forest hairpin at sunrise
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdd-1f9&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fdd-1f9.jpg" width="260" alt="Rally car drifting a gravel forest hairpin at sunrise" title="Rally car drifting a gravel forest hairpin at sunrise"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fdd-1f9.jpg" width="260" alt="Rally car drifting a gravel forest hairpin at sunrise" title="Rally car drifting a gravel forest hairpin at sunrise"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fdd-1f9&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1679,9 +1676,9 @@ A multi-shot sequence on a gravel forest road at sunrise. Start with a wide shot
 <a id="prmpt-01a12fde-827"></a>
 ### Steam locomotive thundering over a misty viaduct with whistle
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fde-827&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fde-827.jpg" width="260" alt="Steam locomotive thundering over a misty viaduct with whistle" title="Steam locomotive thundering over a misty viaduct with whistle"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fde-827.jpg" width="260" alt="Steam locomotive thundering over a misty viaduct with whistle" title="Steam locomotive thundering over a misty viaduct with whistle"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fde-827&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1695,9 +1692,9 @@ A wide shot from beside the tracks of a black steam locomotive thundering past a
 <a id="prmpt-01a12fde-5ad"></a>
 ### Glacier calving into a still grey fjord with native audio
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fde-5ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/prmpt-01a12fde-5ad.jpg" width="260" alt="Glacier calving into a still grey fjord with native audio" title="Glacier calving into a still grey fjord with native audio"></a>
+<a href="https://prmpt.bio/prmptbio/1XJzTL"><img src="previews/prmpt-01a12fde-5ad.jpg" width="260" alt="Glacier calving into a still grey fjord with native audio" title="Glacier calving into a still grey fjord with native audio"></a>
 
-[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=prmpt-01a12fde-5ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@prmptbio](https://prmpt.bio/prmptbio/1XJzTL) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1711,9 +1708,9 @@ A wide shot of a blue glacier wall rising from a still grey fjord as a huge slab
 <a id="rep-bjhy59wzgxrmr0cx"></a>
 ### Macro mechanical watch gears turning in golden light
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-bjhy59wzgxrmr0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-bjhy59wzgxrmr0cx.jpg" width="260" alt="Macro mechanical watch gears turning in golden light" title="Macro mechanical watch gears turning in golden light"></a>
+<a href="https://replicate.com/p/bjhy59wzgxrmr0cxprnaq7t838"><img src="previews/rep-bjhy59wzgxrmr0cx.jpg" width="260" alt="Macro mechanical watch gears turning in golden light" title="Macro mechanical watch gears turning in golden light"></a>
 
-[@pixverse](https://replicate.com/p/bjhy59wzgxrmr0cxprnaq7t838) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-bjhy59wzgxrmr0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/bjhy59wzgxrmr0cxprnaq7t838) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1727,9 +1724,9 @@ Shot 1: extreme close-up of a mechanical watch movement, gears turning with cris
 <a id="rep-sma9b60xe9rmt0cx"></a>
 ### Aerial tracking shot gliding over snowy peaks at sunrise
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-sma9b60xe9rmt0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-sma9b60xe9rmt0cx.jpg" width="260" alt="Aerial tracking shot gliding over snowy peaks at sunrise" title="Aerial tracking shot gliding over snowy peaks at sunrise"></a>
+<a href="https://replicate.com/p/sma9b60xe9rmt0cxpr9b4pq5tr"><img src="previews/rep-sma9b60xe9rmt0cx.jpg" width="260" alt="Aerial tracking shot gliding over snowy peaks at sunrise" title="Aerial tracking shot gliding over snowy peaks at sunrise"></a>
 
-[@pixverse](https://replicate.com/p/sma9b60xe9rmt0cxpr9b4pq5tr) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-sma9b60xe9rmt0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/sma9b60xe9rmt0cxpr9b4pq5tr) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1743,9 +1740,9 @@ A cinematic aerial tracking shot gliding over a snowy mountain range at sunrise,
 <a id="ws-27e0f20a7018"></a>
 ### Street magician performing on a rainy Paris sidewalk at dusk
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-27e0f20a7018&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-27e0f20a7018.jpg" width="260" alt="Street magician performing on a rainy Paris sidewalk at dusk" title="Street magician performing on a rainy Paris sidewalk at dusk"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video"><img src="previews/ws-27e0f20a7018.jpg" width="260" alt="Street magician performing on a rainy Paris sidewalk at dusk" title="Street magician performing on a rainy Paris sidewalk at dusk"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-27e0f20a7018&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/text-to-video) · `PixVerse C1` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1759,9 +1756,9 @@ A charismatic street magician in a worn velvet coat performs on a rainy Paris si
 <a id="fal-v6-text-to-video"></a>
 ### Tabby cat tracking a bird through a sunlit window
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-v6-text-to-video.jpg" width="260" alt="Tabby cat tracking a bird through a sunlit window" title="Tabby cat tracking a bird through a sunlit window"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/v6/text-to-video"><img src="previews/fal-v6-text-to-video.jpg" width="260" alt="Tabby cat tracking a bird through a sunlit window" title="Tabby cat tracking a bird through a sunlit window"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-v6-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1775,9 +1772,9 @@ The cat's ears twitch as it tracks a bird outside the window. It shifts its weig
 <a id="fal-c1-text-to-video"></a>
 ### High-speed downhill skateboarding action tracking shot
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-text-to-video&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/fal-c1-text-to-video.jpg" width="260" alt="High-speed downhill skateboarding action tracking shot" title="High-speed downhill skateboarding action tracking shot"></a>
+<a href="https://fal.ai/models/fal-ai/pixverse/c1/text-to-video"><img src="previews/fal-c1-text-to-video.jpg" width="260" alt="High-speed downhill skateboarding action tracking shot" title="High-speed downhill skateboarding action tracking shot"></a>
 
-[@fal](https://fal.ai/models/fal-ai/pixverse/c1/text-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=fal-c1-text-to-video&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@fal](https://fal.ai/models/fal-ai/pixverse/c1/text-to-video) · `PixVerse C1` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1791,9 +1788,9 @@ Hyper-dynamic fast-paced action sports shot, high shutter speed, crisp motion, a
 <a id="rep-kyk8gqcqa5rmw0cw"></a>
 ### Weightless lion drifting upward through an enchanted forest
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-kyk8gqcqa5rmw0cw&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-kyk8gqcqa5rmw0cw.jpg" width="260" alt="Weightless lion drifting upward through an enchanted forest" title="Weightless lion drifting upward through an enchanted forest"></a>
+<a href="https://replicate.com/p/kyk8gqcqa5rmw0cw1ge9er0b9w"><img src="previews/rep-kyk8gqcqa5rmw0cw.jpg" width="260" alt="Weightless lion drifting upward through an enchanted forest" title="Weightless lion drifting upward through an enchanted forest"></a>
 
-[@pixverse](https://replicate.com/p/kyk8gqcqa5rmw0cw1ge9er0b9w) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-kyk8gqcqa5rmw0cw&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/kyk8gqcqa5rmw0cw1ge9er0b9w) · `PixVerse V5.6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1807,9 +1804,9 @@ A majestic lion drifts slowly upward through an enchanted forest, suspended weig
 <a id="rep-ptct04dq1xrmw0cw"></a>
 ### Snow leopard floating upward through sunlit mist
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ptct04dq1xrmw0cw&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-ptct04dq1xrmw0cw.jpg" width="260" alt="Snow leopard floating upward through sunlit mist" title="Snow leopard floating upward through sunlit mist"></a>
+<a href="https://replicate.com/p/ptct04dq1xrmw0cw1gbrax6w88"><img src="previews/rep-ptct04dq1xrmw0cw.jpg" width="260" alt="Snow leopard floating upward through sunlit mist" title="Snow leopard floating upward through sunlit mist"></a>
 
-[@pixverse](https://replicate.com/p/ptct04dq1xrmw0cw1gbrax6w88) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ptct04dq1xrmw0cw&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/ptct04dq1xrmw0cw1gbrax6w88) · `PixVerse V5.6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1823,9 +1820,9 @@ A snow leopard slowly floating upwards in a forest, magically catching golden ho
 <a id="rep-w47kqj78v1rmy0cw"></a>
 ### Red hummingbird darting through a sunlit redwood forest
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-w47kqj78v1rmy0cw&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-w47kqj78v1rmy0cw.jpg" width="260" alt="Red hummingbird darting through a sunlit redwood forest" title="Red hummingbird darting through a sunlit redwood forest"></a>
+<a href="https://replicate.com/p/w47kqj78v1rmy0cw1g883esram"><img src="previews/rep-w47kqj78v1rmy0cw.jpg" width="260" alt="Red hummingbird darting through a sunlit redwood forest" title="Red hummingbird darting through a sunlit redwood forest"></a>
 
-[@pixverse](https://replicate.com/p/w47kqj78v1rmy0cw1g883esram) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-w47kqj78v1rmy0cw&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/w47kqj78v1rmy0cw1g883esram) · `PixVerse V5.6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1839,9 +1836,9 @@ a red hummingbird flying in a sunlit majestic redwood forest
 <a id="rep-g00hpvpex1rm80cr"></a>
 ### Arctic fox sleeping on ice floes under the aurora
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-g00hpvpex1rm80cr&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-g00hpvpex1rm80cr.jpg" width="260" alt="Arctic fox sleeping on ice floes under the aurora" title="Arctic fox sleeping on ice floes under the aurora"></a>
+<a href="https://replicate.com/p/g00hpvpex1rm80crxj9vk8pzsm"><img src="previews/rep-g00hpvpex1rm80cr.jpg" width="260" alt="Arctic fox sleeping on ice floes under the aurora" title="Arctic fox sleeping on ice floes under the aurora"></a>
 
-[@pixverse](https://replicate.com/p/g00hpvpex1rm80crxj9vk8pzsm) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-g00hpvpex1rm80cr&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/g00hpvpex1rm80crxj9vk8pzsm) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1855,9 +1852,9 @@ A lone arctic fox curled sleeping on ice floes, aurora borealis dancing overhead
 <a id="rep-gshh0d61vhrm80cr"></a>
 ### Hummingbird suspended mid-flight in morning mist
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-gshh0d61vhrm80cr&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-gshh0d61vhrm80cr.jpg" width="260" alt="Hummingbird suspended mid-flight in morning mist" title="Hummingbird suspended mid-flight in morning mist"></a>
+<a href="https://replicate.com/p/gshh0d61vhrm80crxj695gpp3w"><img src="previews/rep-gshh0d61vhrm80cr.jpg" width="260" alt="Hummingbird suspended mid-flight in morning mist" title="Hummingbird suspended mid-flight in morning mist"></a>
 
-[@pixverse](https://replicate.com/p/gshh0d61vhrm80crxj695gpp3w) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-gshh0d61vhrm80cr&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/gshh0d61vhrm80crxj695gpp3w) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1871,9 +1868,9 @@ A hummingbird frozen mid-flight, iridescent feathers catching golden hour light 
 <a id="rw-v5-5-first-last-frame"></a>
 ### Genealogy documentary main-title reveal
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-5-first-last-frame&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rw-v5-5-first-last-frame.jpg" width="260" alt="Genealogy documentary main-title reveal" title="Genealogy documentary main-title reveal"></a>
+<a href="https://runware.ai/docs/models/pixverse-v5-5/examples#first-last-frame"><img src="previews/rw-v5-5-first-last-frame.jpg" width="260" alt="Genealogy documentary main-title reveal" title="Genealogy documentary main-title reveal"></a>
 
-[@runware](https://runware.ai/docs/models/pixverse-v5-5/examples#first-last-frame) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rw-v5-5-first-last-frame&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@runware](https://runware.ai/docs/models/pixverse-v5-5/examples#first-last-frame) · `PixVerse V5.5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1887,9 +1884,9 @@ Create a five-second cinematic main-title reveal for a prestige genealogy docume
 <a id="ws-3f79c773724f"></a>
 ### Solitary samurai in Kurosawa-inspired widescreen epic
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-3f79c773724f&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-3f79c773724f.jpg" width="260" alt="Solitary samurai in Kurosawa-inspired widescreen epic" title="Solitary samurai in Kurosawa-inspired widescreen epic"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.6/text-to-video"><img src="previews/ws-3f79c773724f.jpg" width="260" alt="Solitary samurai in Kurosawa-inspired widescreen epic" title="Solitary samurai in Kurosawa-inspired widescreen epic"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/text-to-video) · `PixVerse V5.6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-3f79c773724f&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.6/text-to-video) · `PixVerse V5.6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1903,9 +1900,9 @@ Cinematic wide shot, historical epic in the style of Akira Kurosawa — a solita
 <a id="ws-bb481dfaea82"></a>
 ### Daytime forest transforming into a glowing enchanted wood
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-bb481dfaea82&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-bb481dfaea82.jpg" width="260" alt="Daytime forest transforming into a glowing enchanted wood" title="Daytime forest transforming into a glowing enchanted wood"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition"><img src="previews/ws-bb481dfaea82.jpg" width="260" alt="Daytime forest transforming into a glowing enchanted wood" title="Daytime forest transforming into a glowing enchanted wood"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-bb481dfaea82&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition) · `PixVerse V5.5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -1919,9 +1916,9 @@ Smoothly transition from the daytime natural forest in the first image to the gl
 <a id="ws-564c514f0e9c"></a>
 ### Drone pullback of a traveler on a sunlit country road
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-564c514f0e9c&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-564c514f0e9c.jpg" width="260" alt="Drone pullback of a traveler on a sunlit country road" title="Drone pullback of a traveler on a sunlit country road"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-i2v"><img src="previews/ws-564c514f0e9c.jpg" width="260" alt="Drone pullback of a traveler on a sunlit country road" title="Drone pullback of a traveler on a sunlit country road"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-564c514f0e9c&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-i2v) · `PixVerse V5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1938,9 +1935,9 @@ A young woman standing with a backpack on a countryside road, looking ahead into
 <a id="pv-6-ai-video-generator-review-combat-chaos"></a>
 ### Giant armored ape rampaging through a collapsing city
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-6-ai-video-generator-review-combat-chaos&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-6-ai-video-generator-review-combat-chaos.jpg" width="260" alt="Giant armored ape rampaging through a collapsing city" title="Giant armored ape rampaging through a collapsing city"></a>
+<a href="https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review"><img src="previews/pv-6-ai-video-generator-review-combat-chaos.jpg" width="260" alt="Giant armored ape rampaging through a collapsing city" title="Giant armored ape rampaging through a collapsing city"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-6-ai-video-generator-review-combat-chaos&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/pixverse-v6-ai-video-generator-review) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1954,9 +1951,9 @@ A low-angle fast tracking shot of a giant green ape monster with heavy metal arm
 <a id="pv-video-model-review-paper-airplane-libra"></a>
 ### Paper airplane flying through a grand library into a portal
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-video-model-review-paper-airplane-libra&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/pv-video-model-review-paper-airplane-libra.jpg" width="260" alt="Paper airplane flying through a grand library into a portal" title="Paper airplane flying through a grand library into a portal"></a>
+<a href="https://pixverse.ai/en/blog/pixverse-c1-cinematic-ai-video-model-review"><img src="previews/pv-video-model-review-paper-airplane-libra.jpg" width="260" alt="Paper airplane flying through a grand library into a portal" title="Paper airplane flying through a grand library into a portal"></a>
 
-[@PixVerse_](https://pixverse.ai/en/blog/pixverse-c1-cinematic-ai-video-model-review) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=pv-video-model-review-paper-airplane-libra&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@PixVerse_](https://pixverse.ai/en/blog/pixverse-c1-cinematic-ai-video-model-review) · `PixVerse C1` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1970,9 +1967,9 @@ A paper airplane speeds through a grand library. Pages fly around it. It enters 
 <a id="rep-710e6yatz5rmw0cx"></a>
 ### Lone astronaut on a red Martian dune at sunset
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-710e6yatz5rmw0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-710e6yatz5rmw0cx.jpg" width="260" alt="Lone astronaut on a red Martian dune at sunset" title="Lone astronaut on a red Martian dune at sunset"></a>
+<a href="https://replicate.com/p/710e6yatz5rmw0cxpr7v7yr7yr"><img src="previews/rep-710e6yatz5rmw0cx.jpg" width="260" alt="Lone astronaut on a red Martian dune at sunset" title="Lone astronaut on a red Martian dune at sunset"></a>
 
-[@pixverse](https://replicate.com/p/710e6yatz5rmw0cxpr7v7yr7yr) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-710e6yatz5rmw0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/710e6yatz5rmw0cxpr7v7yr7yr) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -1986,9 +1983,9 @@ Shot 1, wide establishing shot of a lone astronaut standing on a red Martian dun
 <a id="rep-ry0chcs66srmr0cx"></a>
 ### Flickering cyberpunk noodle shop neon sign in the rain
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ry0chcs66srmr0cx&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/rep-ry0chcs66srmr0cx.jpg" width="260" alt="Flickering cyberpunk noodle shop neon sign in the rain" title="Flickering cyberpunk noodle shop neon sign in the rain"></a>
+<a href="https://replicate.com/p/ry0chcs66srmr0cxpr8rkxrepm"><img src="previews/rep-ry0chcs66srmr0cx.jpg" width="260" alt="Flickering cyberpunk noodle shop neon sign in the rain" title="Flickering cyberpunk noodle shop neon sign in the rain"></a>
 
-[@pixverse](https://replicate.com/p/ry0chcs66srmr0cxpr8rkxrepm) · `PixVerse V6` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=rep-ry0chcs66srmr0cx&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@pixverse](https://replicate.com/p/ry0chcs66srmr0cxpr8rkxrepm) · `PixVerse V6` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -2002,9 +1999,9 @@ A glowing neon sign that reads 'PixVerse V6' flickers to life above the entrance
 <a id="ws-602e2c86891a"></a>
 ### Discovery amid multiplying holographic data screens
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-602e2c86891a&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-602e2c86891a.jpg" width="260" alt="Discovery amid multiplying holographic data screens" title="Discovery amid multiplying holographic data screens"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-c1/image-to-video"><img src="previews/ws-602e2c86891a.jpg" width="260" alt="Discovery amid multiplying holographic data screens" title="Discovery amid multiplying holographic data screens"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/image-to-video) · `PixVerse C1` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-602e2c86891a&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-c1/image-to-video) · `PixVerse C1` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -2018,9 +2015,9 @@ He leans forward suddenly, eyes widening — he's found something. Holographic s
 <a id="ws-0c87c79f2e24"></a>
 ### Fast-paced cyberpunk chase through a holographic night alley
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-0c87c79f2e24&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-0c87c79f2e24.jpg" width="260" alt="Fast-paced cyberpunk chase through a holographic night alley" title="Fast-paced cyberpunk chase through a holographic night alley"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video"><img src="previews/ws-0c87c79f2e24.jpg" width="260" alt="Fast-paced cyberpunk chase through a holographic night alley" title="Fast-paced cyberpunk chase through a holographic night alley"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-0c87c79f2e24&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/text-to-video) · `PixVerse V5.5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -2039,9 +2036,9 @@ Sound: heavy electronic beat, rain, distant sirens, their breath and footsteps c
 <a id="ws-b7c3dd8f289e"></a>
 ### Slow dolly push-in along a lit sci-fi corridor
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-b7c3dd8f289e&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-b7c3dd8f289e.jpg" width="260" alt="Slow dolly push-in along a lit sci-fi corridor" title="Slow dolly push-in along a lit sci-fi corridor"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video"><img src="previews/ws-b7c3dd8f289e.jpg" width="260" alt="Slow dolly push-in along a lit sci-fi corridor" title="Slow dolly push-in along a lit sci-fi corridor"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-b7c3dd8f289e&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5/image-to-video) · `PixVerse V5.5` · Image → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
@@ -2060,9 +2057,9 @@ Sound: low rumbling engine ambience, quiet metallic echoes, and a rising deep sy
 <a id="ws-edad8b9ef46d"></a>
 ### Casual outfit transforming into armored sci-fi hero
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-edad8b9ef46d&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-edad8b9ef46d.jpg" width="260" alt="Casual outfit transforming into armored sci-fi hero" title="Casual outfit transforming into armored sci-fi hero"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition"><img src="previews/ws-edad8b9ef46d.jpg" width="260" alt="Casual outfit transforming into armored sci-fi hero" title="Casual outfit transforming into armored sci-fi hero"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition) · `PixVerse V5.5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-edad8b9ef46d&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5.5-transition) · `PixVerse V5.5` · First/last frame
 
 <details>
 <summary>Prompt</summary>
@@ -2076,9 +2073,9 @@ Create a transformation transition from the casual version of the character in t
 <a id="ws-d196c546c3d9"></a>
 ### Steampunk inventor in a gas-lit brass clockwork workshop
 
-<a href="https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d196c546c3d9&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=pixverse_v7"><img src="previews/ws-d196c546c3d9.jpg" width="260" alt="Steampunk inventor in a gas-lit brass clockwork workshop" title="Steampunk inventor in a gas-lit brass clockwork workshop"></a>
+<a href="https://wavespeed.ai/models/pixverse/pixverse-v5-t2v"><img src="previews/ws-d196c546c3d9.jpg" width="260" alt="Steampunk inventor in a gas-lit brass clockwork workshop" title="Steampunk inventor in a gas-lit brass clockwork workshop"></a>
 
-[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?prompt_id=ws-d196c546c3d9&utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
+[@wavespeedai](https://wavespeed.ai/models/pixverse/pixverse-v5-t2v) · `PixVerse V5` · Text → video · **[In Freebeat ausprobieren →](https://freebeat.ai/pixverse-v7-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=pixverse_v7)**
 
 <details>
 <summary>Prompt</summary>
