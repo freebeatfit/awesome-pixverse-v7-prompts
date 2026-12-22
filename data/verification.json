@@ -844,7 +844,7 @@
     "post_url": "https://wavespeed.ai/models/pixverse/pixverse-v6-max/image-to-video",
     "creator": "wavespeedai",
     "model_version": "PixVerse V6 Max",
-    "checked_at": "2026-12-21"
+    "checked_at": "2026-12-22"
   },
   "ws-3f79c773724f": {
     "status": "found",
@@ -1067,7 +1067,7 @@
     "post_url": "https://wavespeed.ai/models/pixverse/pixverse-v6-max/text-to-video",
     "creator": "wavespeedai",
     "model_version": "PixVerse V6 Max",
-    "checked_at": "2026-12-21"
+    "checked_at": "2026-12-22"
   },
   "ws-abc7f70f3893": {
     "status": "found",
